@@ -1,0 +1,2571 @@
+{
+ "categories": [
+  {
+   "slug": "skincare",
+   "name": {
+    "en": "Skincare",
+    "ar": "العناية بالبشرة"
+   },
+   "description": {
+    "en": "Serums, toners & creams for every skin type",
+    "ar": "سيرومات وتونر وكريمات لكل أنواع البشرة"
+   },
+   "photo": "1598440947619-2c35fc9aa908",
+   "children": [
+    {
+     "slug": "cleansers",
+     "name": {
+      "en": "Cleansers",
+      "ar": "المنظفات"
+     }
+    },
+    {
+     "slug": "toners-essences",
+     "name": {
+      "en": "Toners & Essences",
+      "ar": "التونر والإيسنس"
+     }
+    },
+    {
+     "slug": "serums",
+     "name": {
+      "en": "Serums",
+      "ar": "السيرومات"
+     }
+    },
+    {
+     "slug": "moisturisers",
+     "name": {
+      "en": "Moisturisers",
+      "ar": "المرطبات"
+     }
+    },
+    {
+     "slug": "masks",
+     "name": {
+      "en": "Masks",
+      "ar": "الأقنعة"
+     }
+    },
+    {
+     "slug": "sun-care",
+     "name": {
+      "en": "Sun Care",
+      "ar": "الحماية من الشمس"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "makeup",
+   "name": {
+    "en": "Makeup",
+    "ar": "المكياج"
+   },
+   "description": {
+    "en": "Skin-first colour, brushes & palettes",
+    "ar": "ألوان تحترم البشرة وفرش ولوحات ظلال"
+   },
+   "photo": "1522335789203-aabd1fc54bc9",
+   "children": [
+    {
+     "slug": "face",
+     "name": {
+      "en": "Face",
+      "ar": "الوجه"
+     }
+    },
+    {
+     "slug": "lips",
+     "name": {
+      "en": "Lips",
+      "ar": "الشفاه"
+     }
+    },
+    {
+     "slug": "eyes",
+     "name": {
+      "en": "Eyes",
+      "ar": "العيون"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "haircare",
+   "name": {
+    "en": "Haircare",
+    "ar": "العناية بالشعر"
+   },
+   "description": {
+    "en": "Scalp care, oils & repair",
+    "ar": "عناية بفروة الرأس وزيوت وترميم"
+   },
+   "photo": "1522337360788-8b13dee7a37e",
+   "children": [
+    {
+     "slug": "shampoo-conditioner",
+     "name": {
+      "en": "Shampoo & Conditioner",
+      "ar": "الشامبو والبلسم"
+     }
+    },
+    {
+     "slug": "hair-oils-treatments",
+     "name": {
+      "en": "Oils & Treatments",
+      "ar": "الزيوت والعلاجات"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "body-care",
+   "name": {
+    "en": "Body Care",
+    "ar": "العناية بالجسم"
+   },
+   "description": {
+    "en": "Butters, washes & oils",
+    "ar": "زبدة الجسم والغسول والزيوت"
+   },
+   "photo": "1526947425960-945c6e72858f",
+   "children": []
+  },
+  {
+   "slug": "fragrance",
+   "name": {
+    "en": "Fragrance",
+    "ar": "العطور"
+   },
+   "description": {
+    "en": "Eau de parfums, mists & oils",
+    "ar": "عطور أو دو بارفان ورذاذ وزيوت عطرية"
+   },
+   "photo": "1594035910387-fea47794261f",
+   "children": []
+  },
+  {
+   "slug": "beauty-tools",
+   "name": {
+    "en": "Beauty Tools",
+    "ar": "أدوات التجميل"
+   },
+   "description": {
+    "en": "Gua sha, rollers & brushes",
+    "ar": "أحجار غوا شا وأسطوانات تدليك وفرش"
+   },
+   "photo": "1512496015851-a90fb38ba796",
+   "children": []
+  }
+ ],
+ "brands": [
+  {
+   "slug": "maison-lune",
+   "name": "Maison Lune",
+   "origin": {
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "description": {
+    "en": "<p>Moon-harvested botanicals and silk-finish creams.</p>",
+    "ar": "<p>نباتات تُقطف تحت ضوء القمر وكريمات بلمسة حريرية.</p>"
+   },
+   "photo": "1620916566398-39f1143ab7be"
+  },
+  {
+   "slug": "seoul-dew",
+   "name": "Seoul Dew",
+   "origin": {
+    "en": "Seoul",
+    "ar": "سيول"
+   },
+   "description": {
+    "en": "<p>Glass-skin essentials, layered the K-Beauty way.</p>",
+    "ar": "<p>أساسيات البشرة الزجاجية، بطبقات على الطريقة الكورية.</p>"
+   },
+   "photo": "1601049541289-9b1b7bbbfe19"
+  },
+  {
+   "slug": "verdant",
+   "name": "Verdant",
+   "origin": {
+    "en": "Copenhagen",
+    "ar": "كوبنهاغن"
+   },
+   "description": {
+    "en": "<p>Plant-powered actives in refillable glass.</p>",
+    "ar": "<p>مكونات فعالة من النباتات في عبوات زجاجية قابلة لإعادة التعبئة.</p>"
+   },
+   "photo": "1598440947619-2c35fc9aa908"
+  },
+  {
+   "slug": "atelier-no7",
+   "name": "Atelier Nº7",
+   "origin": {
+    "en": "London",
+    "ar": "لندن"
+   },
+   "description": {
+    "en": "<p>Lab-precise serums with clinical percentages.</p>",
+    "ar": "<p>سيرومات دقيقة كالمختبر بنسب مدروسة سريرياً.</p>"
+   },
+   "photo": "1608248543803-ba4f8c70ae0b"
+  },
+  {
+   "slug": "kora",
+   "name": "Kōra",
+   "origin": {
+    "en": "Kyoto",
+    "ar": "كيوتو"
+   },
+   "description": {
+    "en": "<p>Rituals rooted in rice, camellia and calm.</p>",
+    "ar": "<p>طقوس أساسها الأرز والكاميليا والهدوء.</p>"
+   },
+   "photo": "1596462502278-27bfdc403348"
+  },
+  {
+   "slug": "halcyon",
+   "name": "Halcyon",
+   "origin": {
+    "en": "Los Angeles",
+    "ar": "لوس أنجلوس"
+   },
+   "description": {
+    "en": "<p>Clean colour for skin-first, effortless looks.</p>",
+    "ar": "<p>ألوان نظيفة لإطلالات طبيعية تحترم البشرة.</p>"
+   },
+   "photo": "1522335789203-aabd1fc54bc9"
+  },
+  {
+   "slug": "petal-and-pine",
+   "name": "Petal & Pine",
+   "origin": {
+    "en": "Melbourne",
+    "ar": "ملبورن"
+   },
+   "description": {
+    "en": "<p>Body care inspired by native flora.</p>",
+    "ar": "<p>عناية بالجسم مستوحاة من النباتات المحلية.</p>"
+   },
+   "photo": "1612817288484-6f916006741a"
+  },
+  {
+   "slug": "oud-noir",
+   "name": "Oud Noir",
+   "origin": {
+    "en": "Dubai",
+    "ar": "دبي"
+   },
+   "description": {
+    "en": "<p>Rare ouds and amber, blended by hand.</p>",
+    "ar": "<p>عود نادر وعنبر يُمزجان يدوياً.</p>"
+   },
+   "photo": "1541643600914-78b084683601"
+  }
+ ],
+ "concerns": [
+  {
+   "slug": "acne-blemishes",
+   "name": {
+    "en": "Acne & Blemishes",
+    "ar": "حب الشباب والشوائب"
+   },
+   "icon": "drop",
+   "description": {
+    "en": "Clarifying, non-comedogenic formulas that calm active breakouts and fade the marks they leave behind.",
+    "ar": "تركيبات منقية لا تسد المسام تهدّئ البثور وتخفف الآثار التي تتركها."
+   },
+   "ingredients": {
+    "en": "Salicylic acid, Niacinamide, Zinc",
+    "ar": "حمض الساليسيليك، النياسيناميد، الزنك"
+   },
+   "photo": "1620916566398-39f1143ab7be"
+  },
+  {
+   "slug": "dry-skin",
+   "name": {
+    "en": "Dry Skin",
+    "ar": "البشرة الجافة"
+   },
+   "icon": "droplet",
+   "description": {
+    "en": "Ceramide-rich creams and humectant essences that rebuild the barrier and hold onto moisture through dry winters.",
+    "ar": "كريمات غنية بالسيراميد وإيسنس مرطب يعيد بناء حاجز البشرة ويحبس الرطوبة طوال الشتاء الجاف."
+   },
+   "ingredients": {
+    "en": "Ceramides, Squalane, Hyaluronic acid",
+    "ar": "السيراميد، السكوالين، حمض الهيالورونيك"
+   },
+   "photo": "1619451334792-150fd785ee74"
+  },
+  {
+   "slug": "anti-aging",
+   "name": {
+    "en": "Anti-Aging",
+    "ar": "مكافحة علامات التقدم في السن"
+   },
+   "icon": "sparkle",
+   "description": {
+    "en": "Retinal, peptides and antioxidants — the proven actives for smoother texture and firmer, bouncier skin.",
+    "ar": "الريتينال والببتيدات ومضادات الأكسدة — مكونات مثبتة لملمس أنعم وبشرة أكثر تماسكاً ومرونة."
+   },
+   "ingredients": {
+    "en": "Retinal, Peptides, Bakuchiol",
+    "ar": "الريتينال، الببتيدات، الباكوتشيول"
+   },
+   "photo": "1608248543803-ba4f8c70ae0b"
+  },
+  {
+   "slug": "dark-spots",
+   "name": {
+    "en": "Dark Spots",
+    "ar": "البقع الداكنة"
+   },
+   "icon": "moon",
+   "description": {
+    "en": "Vitamin C, tranexamic acid and niacinamide to even tone and soften hyperpigmentation over weeks.",
+    "ar": "فيتامين C وحمض الترانيكساميك والنياسيناميد لتوحيد اللون وتخفيف التصبغات خلال أسابيع."
+   },
+   "ingredients": {
+    "en": "Vitamin C, Tranexamic acid, Arbutin",
+    "ar": "فيتامين C، حمض الترانيكساميك، الأربوتين"
+   },
+   "photo": "1571781926291-c477ebfd024b"
+  },
+  {
+   "slug": "sensitive-skin",
+   "name": {
+    "en": "Sensitive Skin",
+    "ar": "البشرة الحساسة"
+   },
+   "icon": "leaf",
+   "description": {
+    "en": "Fragrance-free, dermatologist-tested formulas with centella and oat to soothe redness and reactivity.",
+    "ar": "تركيبات خالية من العطور ومختبرة من أطباء الجلد بالسنتيلا والشوفان لتهدئة الاحمرار والتهيج."
+   },
+   "ingredients": {
+    "en": "Centella, Oat, Panthenol",
+    "ar": "السنتيلا، الشوفان، البانثينول"
+   },
+   "photo": "1598440947619-2c35fc9aa908"
+  },
+  {
+   "slug": "hair-fall",
+   "name": {
+    "en": "Hair Fall",
+    "ar": "تساقط الشعر"
+   },
+   "icon": "flask",
+   "description": {
+    "en": "Scalp-first care with rosemary, caffeine and bond-building peptides to reduce breakage and shedding.",
+    "ar": "عناية تبدأ من فروة الرأس بإكليل الجبل والكافيين وببتيدات بناء الروابط للحد من التكسر والتساقط."
+   },
+   "ingredients": {
+    "en": "Rosemary, Caffeine, Biotin",
+    "ar": "إكليل الجبل، الكافيين، البيوتين"
+   },
+   "photo": "1526947425960-945c6e72858f"
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "slug": "midnight-renewal-serum",
+   "brand": "maison-lune",
+   "category": "serums",
+   "root": "skincare",
+   "name": {
+    "en": "Midnight Renewal Serum",
+    "ar": "سيروم التجديد الليلي"
+   },
+   "type": {
+    "en": "Serum",
+    "ar": "سيروم"
+   },
+   "size": {
+    "en": "30 ml",
+    "ar": "30 مل"
+   },
+   "short": {
+    "en": "An overnight serum with 1% encapsulated retinal and bakuchiol that smooths texture and softens fine lines while you sleep — without the sting.",
+    "ar": "سيروم ليلي بنسبة 1% من الريتينال المغلّف والباكوتشيول ينعّم الملمس ويخفف الخطوط الدقيقة أثناء نومك — دون لسع."
+   },
+   "description": {
+    "en": "<p>An overnight serum with 1% encapsulated retinal and bakuchiol that smooths texture and softens fine lines while you sleep — without the sting.</p>",
+    "ar": "<p>سيروم ليلي بنسبة 1% من الريتينال المغلّف والباكوتشيول ينعّم الملمس ويخفف الخطوط الدقيقة أثناء نومك — دون لسع.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.8,
+   "label": "best_seller",
+   "photos": [
+    "1620916566398-39f1143ab7be",
+    "1617897903246-719242758050"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "combination"
+   ],
+   "concerns": [
+    "anti-aging",
+    "dark-spots"
+   ],
+   "new": false,
+   "featured": true,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-001",
+     "option": null,
+     "price": "48.00",
+     "compare_at_price": "60.00",
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "rice-water-glow-toner",
+   "brand": "seoul-dew",
+   "category": "toners-essences",
+   "root": "skincare",
+   "name": {
+    "en": "Rice Water Glow Toner",
+    "ar": "تونر الإشراقة بماء الأرز"
+   },
+   "type": {
+    "en": "Toner",
+    "ar": "تونر"
+   },
+   "size": {
+    "en": "150 ml",
+    "ar": "150 مل"
+   },
+   "short": {
+    "en": "A milky K-Beauty essence-toner with 77% fermented rice water and niacinamide for a translucent, glass-skin glow.",
+    "ar": "تونر وإيسنس كوري حليبي بنسبة 77% من ماء الأرز المخمّر والنياسيناميد لإشراقة شفافة كالزجاج."
+   },
+   "description": {
+    "en": "<p>A milky K-Beauty essence-toner with 77% fermented rice water and niacinamide for a translucent, glass-skin glow.</p>",
+    "ar": "<p>تونر وإيسنس كوري حليبي بنسبة 77% من ماء الأرز المخمّر والنياسيناميد لإشراقة شفافة كالزجاج.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.7,
+   "label": "new",
+   "photos": [
+    "1608248543803-ba4f8c70ae0b",
+    "1598440947619-2c35fc9aa908"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "combination",
+    "oily"
+   ],
+   "concerns": [
+    "dark-spots",
+    "dry-skin"
+   ],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-002",
+     "option": null,
+     "price": "24.00",
+     "compare_at_price": null,
+     "stock": 60
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "cica-calm-barrier-cream",
+   "brand": "verdant",
+   "category": "moisturisers",
+   "root": "skincare",
+   "name": {
+    "en": "Cica Calm Barrier Cream",
+    "ar": "كريم سيكا المهدّئ للحاجز"
+   },
+   "type": {
+    "en": "Moisturiser",
+    "ar": "مرطب"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "A cushiony barrier cream with centella, five ceramides and panthenol that calms redness and locks in moisture for 72 hours.",
+    "ar": "كريم غني للحاجز بالسنتيلا وخمسة أنواع من السيراميد والبانثينول يهدّئ الاحمرار ويحبس الرطوبة لمدة 72 ساعة."
+   },
+   "description": {
+    "en": "<p>A cushiony barrier cream with centella, five ceramides and panthenol that calms redness and locks in moisture for 72 hours.</p>",
+    "ar": "<p>كريم غني للحاجز بالسنتيلا وخمسة أنواع من السيراميد والبانثينول يهدّئ الاحمرار ويحبس الرطوبة لمدة 72 ساعة.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.9,
+   "label": "best_seller",
+   "photos": [
+    "1611930022073-b7a4ba5fcccd",
+    "1619451334792-150fd785ee74"
+   ],
+   "skin_types": [
+    "sensitive",
+    "dry",
+    "normal"
+   ],
+   "concerns": [
+    "sensitive-skin",
+    "dry-skin",
+    "acne-blemishes"
+   ],
+   "new": false,
+   "featured": true,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-003",
+     "option": null,
+     "price": "32.00",
+     "compare_at_price": null,
+     "stock": 55
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "velvet-matte-lip-rosewood",
+   "brand": "atelier-no7",
+   "category": "lips",
+   "root": "makeup",
+   "name": {
+    "en": "Velvet Matte Lip — Rosewood",
+    "ar": "أحمر شفاه مخملي مطفي — روزوود"
+   },
+   "type": {
+    "en": "Lipstick",
+    "ar": "أحمر شفاه"
+   },
+   "size": {
+    "en": "3.5 g",
+    "ar": "3.5 غ"
+   },
+   "short": {
+    "en": "A weightless, blurring matte in a universally flattering rosewood. Infused with squalane so lips never feel dry.",
+    "ar": "لون مطفي خفيف يموّه الخطوط بدرجة روزوود تناسب الجميع، غني بالسكوالين كي لا تجف الشفاه أبداً."
+   },
+   "description": {
+    "en": "<p>A weightless, blurring matte in a universally flattering rosewood. Infused with squalane so lips never feel dry.</p>",
+    "ar": "<p>لون مطفي خفيف يموّه الخطوط بدرجة روزوود تناسب الجميع، غني بالسكوالين كي لا تجف الشفاه أبداً.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Squalane — keeps skin and lips supple through long wear.</li><li>Hyaluronic acid — prevents the finish from settling into lines.</li><li>Mineral pigments — high colour payoff, true to tone.</li></ul>",
+    "ar": "<ul><li>السكوالين — يحافظ على ليونة البشرة والشفاه طوال اليوم.</li><li>حمض الهيالورونيك — يمنع استقرار المنتج في الخطوط.</li><li>أصباغ معدنية — لون غني وصادق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Buildable from sheer to full</li><li>Transfer-resistant, 16-hour wear</li><li>Vegan and cruelty-free</li></ul>",
+    "ar": "<ul><li>قابل للبناء من الشفاف إلى الكامل</li><li>مقاوم للانتقال ويدوم 16 ساعة</li><li>نباتي وخالٍ من القسوة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Dot onto the skin and blend outward with fingertips or a dense brush. Build in thin layers where you need more.</p>",
+    "ar": "<p>ضعي نقاطاً على البشرة ودمجيها نحو الخارج بأطراف الأصابع أو بفرشاة كثيفة. ابني طبقات رقيقة حيث تحتاجين.</p>"
+   },
+   "rating": 4.6,
+   "label": "sale",
+   "photos": [
+    "1586495777744-4413f21062fa",
+    "1512496015851-a90fb38ba796"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-004",
+     "option": null,
+     "price": "22.00",
+     "compare_at_price": "28.00",
+     "stock": 70
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "second-skin-serum-foundation",
+   "brand": "atelier-no7",
+   "category": "face",
+   "root": "makeup",
+   "name": {
+    "en": "Second-Skin Serum Foundation",
+    "ar": "كريم أساس سيروم كالبشرة الثانية"
+   },
+   "type": {
+    "en": "Foundation",
+    "ar": "كريم أساس"
+   },
+   "size": {
+    "en": "30 ml · 36 shades",
+    "ar": "30 مل · 36 درجة"
+   },
+   "short": {
+    "en": "A buildable, skin-like finish in 36 shades developed for South Asian and global undertones. SPF 20, 16-hour wear.",
+    "ar": "لمسة نهائية كالبشرة قابلة للبناء بـ36 درجة طُوّرت لدرجات البشرة في جنوب آسيا والعالم. عامل حماية 20 وثبات 16 ساعة."
+   },
+   "description": {
+    "en": "<p>A buildable, skin-like finish in 36 shades developed for South Asian and global undertones. SPF 20, 16-hour wear.</p>",
+    "ar": "<p>لمسة نهائية كالبشرة قابلة للبناء بـ36 درجة طُوّرت لدرجات البشرة في جنوب آسيا والعالم. عامل حماية 20 وثبات 16 ساعة.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Squalane — keeps skin and lips supple through long wear.</li><li>Hyaluronic acid — prevents the finish from settling into lines.</li><li>Mineral pigments — high colour payoff, true to tone.</li></ul>",
+    "ar": "<ul><li>السكوالين — يحافظ على ليونة البشرة والشفاه طوال اليوم.</li><li>حمض الهيالورونيك — يمنع استقرار المنتج في الخطوط.</li><li>أصباغ معدنية — لون غني وصادق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Buildable from sheer to full</li><li>Transfer-resistant, 16-hour wear</li><li>Vegan and cruelty-free</li></ul>",
+    "ar": "<ul><li>قابل للبناء من الشفاف إلى الكامل</li><li>مقاوم للانتقال ويدوم 16 ساعة</li><li>نباتي وخالٍ من القسوة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Dot onto the skin and blend outward with fingertips or a dense brush. Build in thin layers where you need more.</p>",
+    "ar": "<p>ضعي نقاطاً على البشرة ودمجيها نحو الخارج بأطراف الأصابع أو بفرشاة كثيفة. ابني طبقات رقيقة حيث تحتاجين.</p>"
+   },
+   "rating": 4.7,
+   "label": "best_seller",
+   "photos": [
+    "1596462502278-27bfdc403348",
+    "1522335789203-aabd1fc54bc9"
+   ],
+   "skin_types": [
+    "normal",
+    "combination",
+    "oily",
+    "dry"
+   ],
+   "concerns": [],
+   "new": false,
+   "featured": true,
+   "option": {
+    "key": "shade",
+    "name": {
+     "en": "Shade",
+     "ar": "الدرجة"
+    },
+    "values": [
+     {
+      "key": "porcelain",
+      "value": {
+       "en": "01 Porcelain",
+       "ar": "01 بورسلين"
+      }
+     },
+     {
+      "key": "sand",
+      "value": {
+       "en": "12 Sand",
+       "ar": "12 رملي"
+      }
+     },
+     {
+      "key": "honey",
+      "value": {
+       "en": "24 Honey",
+       "ar": "24 عسلي"
+      }
+     },
+     {
+      "key": "espresso",
+      "value": {
+       "en": "36 Espresso",
+       "ar": "36 إسبريسو"
+      }
+     }
+    ]
+   },
+   "variants": [
+    {
+     "sku": "AU-005-porcelain",
+     "option": "porcelain",
+     "price": "42.00",
+     "compare_at_price": null,
+     "stock": 30
+    },
+    {
+     "sku": "AU-005-sand",
+     "option": "sand",
+     "price": "42.00",
+     "compare_at_price": null,
+     "stock": 30
+    },
+    {
+     "sku": "AU-005-honey",
+     "option": "honey",
+     "price": "42.00",
+     "compare_at_price": null,
+     "stock": 30
+    },
+    {
+     "sku": "AU-005-espresso",
+     "option": "espresso",
+     "price": "42.00",
+     "compare_at_price": null,
+     "stock": 30
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "silk-bond-repair-hair-oil",
+   "brand": "kora",
+   "category": "hair-oils-treatments",
+   "root": "haircare",
+   "name": {
+    "en": "Silk Bond Repair Hair Oil",
+    "ar": "زيت الشعر سيلك بوند للترميم"
+   },
+   "type": {
+    "en": "Hair Oil",
+    "ar": "زيت شعر"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "A featherlight dry oil with camellia, amla and bond-building peptides that tames frizz and strengthens lengths.",
+    "ar": "زيت جاف خفيف كالريشة بالكاميليا والأملا وببتيدات بناء الروابط يروّض التجعّد ويقوّي أطراف الشعر."
+   },
+   "description": {
+    "en": "<p>A featherlight dry oil with camellia, amla and bond-building peptides that tames frizz and strengthens lengths.</p>",
+    "ar": "<p>زيت جاف خفيف كالريشة بالكاميليا والأملا وببتيدات بناء الروابط يروّض التجعّد ويقوّي أطراف الشعر.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Rosemary extract — stimulates the scalp and supports density.</li><li>Amla & camellia oils — smooth the cuticle and add shine.</li><li>Bond-building peptides — repair broken disulphide bonds.</li></ul>",
+    "ar": "<ul><li>خلاصة إكليل الجبل — تنشّط فروة الرأس وتدعم الكثافة.</li><li>زيتا الأملا والكاميليا — ينعّمان الشعر ويضيفان لمعاناً.</li><li>ببتيدات بناء الروابط — ترمّم الروابط المتكسرة.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Less breakage after 3 weeks</li><li>Frizz control in humidity</li><li>Colour-safe and sulphate-free</li></ul>",
+    "ar": "<ul><li>تكسر أقل بعد 3 أسابيع</li><li>تحكم بالتجعد في الرطوبة</li><li>آمن على الشعر المصبوغ وخالٍ من الكبريتات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Work through damp or dry lengths, focusing on the ends. Use daily or as an overnight treatment.</p>",
+    "ar": "<p>وزّعيه على الشعر الرطب أو الجاف مع التركيز على الأطراف. استخدميه يومياً أو كعلاج ليلي.</p>"
+   },
+   "rating": 4.8,
+   "label": "new",
+   "photos": [
+    "1535585209827-a15fcdbc4c2d",
+    "1522337360788-8b13dee7a37e"
+   ],
+   "skin_types": [],
+   "concerns": [
+    "hair-fall"
+   ],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-006",
+     "option": null,
+     "price": "36.00",
+     "compare_at_price": null,
+     "stock": 45
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "scalp-revival-shampoo",
+   "brand": "halcyon",
+   "category": "shampoo-conditioner",
+   "root": "haircare",
+   "name": {
+    "en": "Scalp Revival Shampoo",
+    "ar": "شامبو إنعاش فروة الرأس"
+   },
+   "type": {
+    "en": "Shampoo",
+    "ar": "شامبو"
+   },
+   "size": {
+    "en": "250 ml",
+    "ar": "250 مل"
+   },
+   "short": {
+    "en": "A sulphate-free shampoo with rosemary, caffeine and biotin to rebalance the scalp and reduce breakage-related shedding.",
+    "ar": "شامبو خالٍ من الكبريتات بإكليل الجبل والكافيين والبيوتين يعيد توازن فروة الرأس ويقلل التساقط الناتج عن التكسر."
+   },
+   "description": {
+    "en": "<p>A sulphate-free shampoo with rosemary, caffeine and biotin to rebalance the scalp and reduce breakage-related shedding.</p>",
+    "ar": "<p>شامبو خالٍ من الكبريتات بإكليل الجبل والكافيين والبيوتين يعيد توازن فروة الرأس ويقلل التساقط الناتج عن التكسر.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Rosemary extract — stimulates the scalp and supports density.</li><li>Amla & camellia oils — smooth the cuticle and add shine.</li><li>Bond-building peptides — repair broken disulphide bonds.</li></ul>",
+    "ar": "<ul><li>خلاصة إكليل الجبل — تنشّط فروة الرأس وتدعم الكثافة.</li><li>زيتا الأملا والكاميليا — ينعّمان الشعر ويضيفان لمعاناً.</li><li>ببتيدات بناء الروابط — ترمّم الروابط المتكسرة.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Less breakage after 3 weeks</li><li>Frizz control in humidity</li><li>Colour-safe and sulphate-free</li></ul>",
+    "ar": "<ul><li>تكسر أقل بعد 3 أسابيع</li><li>تحكم بالتجعد في الرطوبة</li><li>آمن على الشعر المصبوغ وخالٍ من الكبريتات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Work through damp or dry lengths, focusing on the ends. Use daily or as an overnight treatment.</p>",
+    "ar": "<p>وزّعيه على الشعر الرطب أو الجاف مع التركيز على الأطراف. استخدميه يومياً أو كعلاج ليلي.</p>"
+   },
+   "rating": 4.5,
+   "label": null,
+   "photos": [
+    "1556229010-6c3f2c9ca5f8",
+    "1608571423902-eed4a5ad8108"
+   ],
+   "skin_types": [],
+   "concerns": [
+    "hair-fall"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-007",
+     "option": null,
+     "price": "26.00",
+     "compare_at_price": null,
+     "stock": 0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "slug": "rose-absolute-body-butter",
+   "brand": "petal-and-pine",
+   "category": "body-care",
+   "root": "body-care",
+   "name": {
+    "en": "Rose Absolute Body Butter",
+    "ar": "زبدة الجسم بخلاصة الورد"
+   },
+   "type": {
+    "en": "Body Butter",
+    "ar": "زبدة جسم"
+   },
+   "size": {
+    "en": "200 ml",
+    "ar": "200 مل"
+   },
+   "short": {
+    "en": "A whipped shea and rosehip body butter, scented with Bulgarian rose absolute. Melts on contact, never greasy.",
+    "ar": "زبدة جسم مخفوقة بالشيا وثمر الورد، معطّرة بخلاصة الورد البلغاري. تذوب عند اللمس ولا تترك أثراً دهنياً."
+   },
+   "description": {
+    "en": "<p>A whipped shea and rosehip body butter, scented with Bulgarian rose absolute. Melts on contact, never greasy.</p>",
+    "ar": "<p>زبدة جسم مخفوقة بالشيا وثمر الورد، معطّرة بخلاصة الورد البلغاري. تذوب عند اللمس ولا تترك أثراً دهنياً.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Shea butter — deeply nourishes very dry skin.</li><li>Rosehip oil — rich in vitamins A and C for tone.</li><li>Glycerin — draws in and holds moisture.</li></ul>",
+    "ar": "<ul><li>زبدة الشيا — تغذّي البشرة الجافة جداً بعمق.</li><li>زيت ثمر الورد — غني بفيتاميني A وC لتوحيد اللون.</li><li>الغليسرين — يجذب الرطوبة ويحبسها.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>48-hour moisture</li><li>Absorbs fast, never greasy</li><li>Dermatologist tested</li></ul>",
+    "ar": "<ul><li>ترطيب لمدة 48 ساعة</li><li>يُمتص بسرعة ولا يترك أثراً دهنياً</li><li>مختبر من أطباء الجلد</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Massage over damp skin after the shower, paying attention to elbows, knees and heels.</p>",
+    "ar": "<p>دلّكيه على البشرة الرطبة بعد الاستحمام مع التركيز على المرفقين والركبتين والكعبين.</p>"
+   },
+   "rating": 4.8,
+   "label": "sale",
+   "photos": [
+    "1576426863848-c21f53c60b19",
+    "1526947425960-945c6e72858f"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "sensitive"
+   ],
+   "concerns": [
+    "dry-skin"
+   ],
+   "new": false,
+   "featured": true,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-008",
+     "option": null,
+     "price": "28.00",
+     "compare_at_price": "35.00",
+     "stock": 50
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "slug": "ambre-santal-eau-de-parfum",
+   "brand": "oud-noir",
+   "category": "fragrance",
+   "root": "fragrance",
+   "name": {
+    "en": "Ambre Santal Eau de Parfum",
+    "ar": "عطر أمبر سانتال أو دو بارفان"
+   },
+   "type": {
+    "en": "Eau de Parfum",
+    "ar": "أو دو بارفان"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "Warm amber, creamy Mysore sandalwood and a whisper of saffron. A quiet, skin-close signature that lasts into the evening.",
+    "ar": "عنبر دافئ وصندل ميسور الكريمي ولمسة من الزعفران. بصمة هادئة قريبة من البشرة تدوم حتى المساء."
+   },
+   "description": {
+    "en": "<p>Warm amber, creamy Mysore sandalwood and a whisper of saffron. A quiet, skin-close signature that lasts into the evening.</p>",
+    "ar": "<p>عنبر دافئ وصندل ميسور الكريمي ولمسة من الزعفران. بصمة هادئة قريبة من البشرة تدوم حتى المساء.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Top — saffron, bergamot, pink pepper.</li><li>Heart — jasmine, iris, black tea.</li><li>Base — sandalwood, amber, soft musk.</li></ul>",
+    "ar": "<ul><li>المقدمة — زعفران، برغموت، فلفل وردي.</li><li>القلب — ياسمين، سوسن، شاي أسود.</li><li>القاعدة — صندل، عنبر، مسك ناعم.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>8–10 hour wear on skin</li><li>Hand-blended in small batches</li><li>Refillable bottle</li></ul>",
+    "ar": "<ul><li>ثبات 8–10 ساعات على البشرة</li><li>يُمزج يدوياً بكميات صغيرة</li><li>زجاجة قابلة لإعادة التعبئة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Spray onto pulse points — wrists, neck and behind the ears. Do not rub; let it settle.</p>",
+    "ar": "<p>رشّيه على نقاط النبض — المعصمين والرقبة وخلف الأذنين. لا تفركي، اتركيه يستقر.</p>"
+   },
+   "rating": 4.9,
+   "label": "best_seller",
+   "photos": [
+    "1541643600914-78b084683601",
+    "1594035910387-fea47794261f"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": false,
+   "featured": true,
+   "option": {
+    "key": "size",
+    "name": {
+     "en": "Size",
+     "ar": "الحجم"
+    },
+    "values": [
+     {
+      "key": "50ml",
+      "value": {
+       "en": "50 ml",
+       "ar": "50 مل"
+      }
+     },
+     {
+      "key": "100ml",
+      "value": {
+       "en": "100 ml",
+       "ar": "100 مل"
+      }
+     }
+    ]
+   },
+   "variants": [
+    {
+     "sku": "AU-009-50ml",
+     "option": "50ml",
+     "price": "118.00",
+     "compare_at_price": null,
+     "stock": 25
+    },
+    {
+     "sku": "AU-009-100ml",
+     "option": "100ml",
+     "price": "168.00",
+     "compare_at_price": null,
+     "stock": 25
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "slug": "rose-quartz-gua-sha",
+   "brand": "maison-lune",
+   "category": "beauty-tools",
+   "root": "beauty-tools",
+   "name": {
+    "en": "Rose Quartz Gua Sha",
+    "ar": "غوا شا من حجر الكوارتز الوردي"
+   },
+   "type": {
+    "en": "Facial Tool",
+    "ar": "أداة للوجه"
+   },
+   "size": {
+    "en": "1 piece",
+    "ar": "قطعة واحدة"
+   },
+   "short": {
+    "en": "Hand-carved rose quartz, contoured to sculpt cheekbones, depuff and help serums absorb. Comes in a silk pouch.",
+    "ar": "كوارتز وردي منحوت يدوياً بشكل يحدد عظام الوجنتين ويخفف الانتفاخ ويساعد على امتصاص السيروم. يأتي في كيس من الحرير."
+   },
+   "description": {
+    "en": "<p>Hand-carved rose quartz, contoured to sculpt cheekbones, depuff and help serums absorb. Comes in a silk pouch.</p>",
+    "ar": "<p>كوارتز وردي منحوت يدوياً بشكل يحدد عظام الوجنتين ويخفف الانتفاخ ويساعد على امتصاص السيروم. يأتي في كيس من الحرير.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Material — grade-A stone, hand-polished.</li><li>Finish — smooth, cool to the touch.</li><li>Care — silk pouch included.</li></ul>",
+    "ar": "<ul><li>الخامة — حجر من الدرجة الأولى مصقول يدوياً.</li><li>اللمسة — ناعمة وباردة عند اللمس.</li><li>العناية — كيس حريري مرفق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Depuffs and sculpts</li><li>Helps serums absorb</li><li>Lasts for years</li></ul>",
+    "ar": "<ul><li>يخفف الانتفاخ ويحدد الملامح</li><li>يساعد على امتصاص السيروم</li><li>يدوم لسنوات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Use on oiled or serum-covered skin. Glide outward and upward from the centre of the face, 5 strokes per area.</p>",
+    "ar": "<p>استخدميها على بشرة عليها زيت أو سيروم. مرّريها نحو الخارج والأعلى من وسط الوجه، 5 مرات لكل منطقة.</p>"
+   },
+   "rating": 4.7,
+   "label": "new",
+   "photos": [
+    "1599305090598-fe179d501227",
+    "1515688594390-b649af70d282"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "combination",
+    "oily",
+    "sensitive"
+   ],
+   "concerns": [
+    "anti-aging"
+   ],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-010",
+     "option": null,
+     "price": "34.00",
+     "compare_at_price": null,
+     "stock": 35
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "slug": "snail-mucin-96-essence",
+   "brand": "seoul-dew",
+   "category": "toners-essences",
+   "root": "skincare",
+   "name": {
+    "en": "Snail Mucin 96 Essence",
+    "ar": "إيسنس مخاط الحلزون 96"
+   },
+   "type": {
+    "en": "Essence",
+    "ar": "إيسنس"
+   },
+   "size": {
+    "en": "100 ml",
+    "ar": "100 مل"
+   },
+   "short": {
+    "en": "A cult K-Beauty essence with 96% snail secretion filtrate to repair, plump and fade the marks left by breakouts.",
+    "ar": "إيسنس كوري شهير بنسبة 96% من خلاصة إفراز الحلزون يرمّم البشرة ويمنحها امتلاءً ويخفف آثار البثور."
+   },
+   "description": {
+    "en": "<p>A cult K-Beauty essence with 96% snail secretion filtrate to repair, plump and fade the marks left by breakouts.</p>",
+    "ar": "<p>إيسنس كوري شهير بنسبة 96% من خلاصة إفراز الحلزون يرمّم البشرة ويمنحها امتلاءً ويخفف آثار البثور.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.8,
+   "label": "best_seller",
+   "photos": [
+    "1598440947619-2c35fc9aa908",
+    "1629198688000-71f23e745b6e"
+   ],
+   "skin_types": [
+    "oily",
+    "combination",
+    "normal",
+    "sensitive"
+   ],
+   "concerns": [
+    "acne-blemishes",
+    "dry-skin"
+   ],
+   "new": false,
+   "featured": true,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-011",
+     "option": null,
+     "price": "27.00",
+     "compare_at_price": null,
+     "stock": 80
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "slug": "vitamin-c-15-brightening-drops",
+   "brand": "verdant",
+   "category": "serums",
+   "root": "skincare",
+   "name": {
+    "en": "Vitamin C 15% Brightening Drops",
+    "ar": "قطرات الإشراقة بفيتامين C 15%"
+   },
+   "type": {
+    "en": "Serum",
+    "ar": "سيروم"
+   },
+   "size": {
+    "en": "30 ml",
+    "ar": "30 مل"
+   },
+   "short": {
+    "en": "Stabilised ethyl ascorbic acid with ferulic acid and tranexamic acid to fade dark spots and even tone in four weeks.",
+    "ar": "حمض الأسكوربيك الإيثيلي المستقر مع حمض الفيروليك والترانيكساميك لتخفيف البقع الداكنة وتوحيد اللون خلال أربعة أسابيع."
+   },
+   "description": {
+    "en": "<p>Stabilised ethyl ascorbic acid with ferulic acid and tranexamic acid to fade dark spots and even tone in four weeks.</p>",
+    "ar": "<p>حمض الأسكوربيك الإيثيلي المستقر مع حمض الفيروليك والترانيكساميك لتخفيف البقع الداكنة وتوحيد اللون خلال أربعة أسابيع.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.6,
+   "label": "sale",
+   "photos": [
+    "1571781926291-c477ebfd024b",
+    "1620916566398-39f1143ab7be"
+   ],
+   "skin_types": [
+    "normal",
+    "combination",
+    "oily"
+   ],
+   "concerns": [
+    "dark-spots",
+    "anti-aging"
+   ],
+   "new": false,
+   "featured": true,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-012",
+     "option": null,
+     "price": "39.00",
+     "compare_at_price": "46.00",
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "slug": "neroli-bloom-body-wash",
+   "brand": "petal-and-pine",
+   "category": "body-care",
+   "root": "body-care",
+   "name": {
+    "en": "Neroli Bloom Body Wash",
+    "ar": "غسول الجسم بزهر النيرولي"
+   },
+   "type": {
+    "en": "Body Wash",
+    "ar": "غسول جسم"
+   },
+   "size": {
+    "en": "300 ml",
+    "ar": "300 مل"
+   },
+   "short": {
+    "en": "A gentle amino-acid cleanser that lathers into a silky cream, leaving skin softly scented with orange blossom.",
+    "ar": "منظف لطيف بالأحماض الأمينية يتحول إلى رغوة كريمية حريرية ويترك البشرة بعطر زهر البرتقال الناعم."
+   },
+   "description": {
+    "en": "<p>A gentle amino-acid cleanser that lathers into a silky cream, leaving skin softly scented with orange blossom.</p>",
+    "ar": "<p>منظف لطيف بالأحماض الأمينية يتحول إلى رغوة كريمية حريرية ويترك البشرة بعطر زهر البرتقال الناعم.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Shea butter — deeply nourishes very dry skin.</li><li>Rosehip oil — rich in vitamins A and C for tone.</li><li>Glycerin — draws in and holds moisture.</li></ul>",
+    "ar": "<ul><li>زبدة الشيا — تغذّي البشرة الجافة جداً بعمق.</li><li>زيت ثمر الورد — غني بفيتاميني A وC لتوحيد اللون.</li><li>الغليسرين — يجذب الرطوبة ويحبسها.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>48-hour moisture</li><li>Absorbs fast, never greasy</li><li>Dermatologist tested</li></ul>",
+    "ar": "<ul><li>ترطيب لمدة 48 ساعة</li><li>يُمتص بسرعة ولا يترك أثراً دهنياً</li><li>مختبر من أطباء الجلد</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Massage over damp skin after the shower, paying attention to elbows, knees and heels.</p>",
+    "ar": "<p>دلّكيه على البشرة الرطبة بعد الاستحمام مع التركيز على المرفقين والركبتين والكعبين.</p>"
+   },
+   "rating": 4.5,
+   "label": "new",
+   "photos": [
+    "1607602132700-068258431c6c",
+    "1526947425960-945c6e72858f"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "sensitive",
+    "oily",
+    "combination"
+   ],
+   "concerns": [],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-013",
+     "option": null,
+     "price": "22.00",
+     "compare_at_price": null,
+     "stock": 65
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "slug": "fleur-de-the-eau-de-parfum",
+   "brand": "oud-noir",
+   "category": "fragrance",
+   "root": "fragrance",
+   "name": {
+    "en": "Fleur de Thé Eau de Parfum",
+    "ar": "عطر فلور دو تيه أو دو بارفان"
+   },
+   "type": {
+    "en": "Eau de Parfum",
+    "ar": "أو دو بارفان"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "Jasmine tea, white peony and soft musk. A luminous floral built for warm afternoons and long-haul flights alike.",
+    "ar": "شاي الياسمين والفاوانيا البيضاء والمسك الناعم. عطر زهري مشرق لفترات الظهيرة الدافئة والرحلات الطويلة على حد سواء."
+   },
+   "description": {
+    "en": "<p>Jasmine tea, white peony and soft musk. A luminous floral built for warm afternoons and long-haul flights alike.</p>",
+    "ar": "<p>شاي الياسمين والفاوانيا البيضاء والمسك الناعم. عطر زهري مشرق لفترات الظهيرة الدافئة والرحلات الطويلة على حد سواء.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Top — saffron, bergamot, pink pepper.</li><li>Heart — jasmine, iris, black tea.</li><li>Base — sandalwood, amber, soft musk.</li></ul>",
+    "ar": "<ul><li>المقدمة — زعفران، برغموت، فلفل وردي.</li><li>القلب — ياسمين، سوسن، شاي أسود.</li><li>القاعدة — صندل، عنبر، مسك ناعم.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>8–10 hour wear on skin</li><li>Hand-blended in small batches</li><li>Refillable bottle</li></ul>",
+    "ar": "<ul><li>ثبات 8–10 ساعات على البشرة</li><li>يُمزج يدوياً بكميات صغيرة</li><li>زجاجة قابلة لإعادة التعبئة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Spray onto pulse points — wrists, neck and behind the ears. Do not rub; let it settle.</p>",
+    "ar": "<p>رشّيه على نقاط النبض — المعصمين والرقبة وخلف الأذنين. لا تفركي، اتركيه يستقر.</p>"
+   },
+   "rating": 4.7,
+   "label": "new",
+   "photos": [
+    "1592945403244-b3fbafd7f539",
+    "1541643600914-78b084683601"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": true,
+   "featured": true,
+   "option": {
+    "key": "size",
+    "name": {
+     "en": "Size",
+     "ar": "الحجم"
+    },
+    "values": [
+     {
+      "key": "50ml",
+      "value": {
+       "en": "50 ml",
+       "ar": "50 مل"
+      }
+     },
+     {
+      "key": "100ml",
+      "value": {
+       "en": "100 ml",
+       "ar": "100 مل"
+      }
+     }
+    ]
+   },
+   "variants": [
+    {
+     "sku": "AU-014-50ml",
+     "option": "50ml",
+     "price": "96.00",
+     "compare_at_price": null,
+     "stock": 30
+    },
+    {
+     "sku": "AU-014-100ml",
+     "option": "100ml",
+     "price": "138.00",
+     "compare_at_price": null,
+     "stock": 30
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "slug": "green-tea-pore-clay-mask",
+   "brand": "seoul-dew",
+   "category": "masks",
+   "root": "skincare",
+   "name": {
+    "en": "Green Tea Pore Clay Mask",
+    "ar": "قناع الطين بالشاي الأخضر للمسام"
+   },
+   "type": {
+    "en": "Mask",
+    "ar": "قناع"
+   },
+   "size": {
+    "en": "100 ml",
+    "ar": "100 مل"
+   },
+   "short": {
+    "en": "Jeju green tea and volcanic clay draw out excess oil in ten minutes, leaving pores clearer and skin soft, never tight.",
+    "ar": "شاي جيجو الأخضر والطين البركاني يمتصان الزيوت الزائدة في عشر دقائق، فتبدو المسام أنقى والبشرة ناعمة دون شد."
+   },
+   "description": {
+    "en": "<p>Jeju green tea and volcanic clay draw out excess oil in ten minutes, leaving pores clearer and skin soft, never tight.</p>",
+    "ar": "<p>شاي جيجو الأخضر والطين البركاني يمتصان الزيوت الزائدة في عشر دقائق، فتبدو المسام أنقى والبشرة ناعمة دون شد.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.6,
+   "label": null,
+   "photos": [
+    "1601049541289-9b1b7bbbfe19",
+    "1608248543803-ba4f8c70ae0b"
+   ],
+   "skin_types": [
+    "oily",
+    "combination"
+   ],
+   "concerns": [
+    "acne-blemishes"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-015",
+     "option": null,
+     "price": "26.00",
+     "compare_at_price": null,
+     "stock": 45
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "slug": "daily-mineral-sunscreen-spf-50",
+   "brand": "verdant",
+   "category": "sun-care",
+   "root": "skincare",
+   "name": {
+    "en": "Daily Mineral Sunscreen SPF 50",
+    "ar": "واقي الشمس المعدني اليومي SPF 50"
+   },
+   "type": {
+    "en": "Sunscreen",
+    "ar": "واقي شمس"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "A sheer zinc sunscreen that disappears on every skin tone — no white cast, reef-considerate and gentle enough for daily wear.",
+    "ar": "واقٍ شفاف بأكسيد الزنك يختفي على كل درجات البشرة — بلا أثر أبيض، صديق للشعاب المرجانية ولطيف للاستخدام اليومي."
+   },
+   "description": {
+    "en": "<p>A sheer zinc sunscreen that disappears on every skin tone — no white cast, reef-considerate and gentle enough for daily wear.</p>",
+    "ar": "<p>واقٍ شفاف بأكسيد الزنك يختفي على كل درجات البشرة — بلا أثر أبيض، صديق للشعاب المرجانية ولطيف للاستخدام اليومي.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.7,
+   "label": "hot",
+   "photos": [
+    "1616394584738-fc6e612e71b9",
+    "1611930022073-b7a4ba5fcccd"
+   ],
+   "skin_types": [
+    "sensitive",
+    "dry",
+    "normal",
+    "combination",
+    "oily"
+   ],
+   "concerns": [
+    "sensitive-skin",
+    "dark-spots"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-016",
+     "option": null,
+     "price": "29.00",
+     "compare_at_price": null,
+     "stock": 75
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "slug": "velvet-cleansing-balm",
+   "brand": "maison-lune",
+   "category": "cleansers",
+   "root": "skincare",
+   "name": {
+    "en": "Velvet Cleansing Balm",
+    "ar": "بلسم التنظيف المخملي"
+   },
+   "type": {
+    "en": "Cleanser",
+    "ar": "منظف"
+   },
+   "size": {
+    "en": "100 ml",
+    "ar": "100 مل"
+   },
+   "short": {
+    "en": "A sorbet-textured balm that melts away sunscreen and long-wear makeup, then rinses clean with no film.",
+    "ar": "بلسم بقوام السوربيه يذيب واقي الشمس والمكياج طويل الثبات، ثم يُشطف تماماً دون أي طبقة متبقية."
+   },
+   "description": {
+    "en": "<p>A sorbet-textured balm that melts away sunscreen and long-wear makeup, then rinses clean with no film.</p>",
+    "ar": "<p>بلسم بقوام السوربيه يذيب واقي الشمس والمكياج طويل الثبات، ثم يُشطف تماماً دون أي طبقة متبقية.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.8,
+   "label": null,
+   "photos": [
+    "1617897903246-719242758050",
+    "1600428877878-1a0fd85beda8"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "sensitive"
+   ],
+   "concerns": [
+    "dry-skin"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-017",
+     "option": null,
+     "price": "34.00",
+     "compare_at_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "slug": "hyaluronic-cloud-moisturiser",
+   "brand": "halcyon",
+   "category": "moisturisers",
+   "root": "skincare",
+   "name": {
+    "en": "Hyaluronic Cloud Moisturiser",
+    "ar": "مرطب السحابة بحمض الهيالورونيك"
+   },
+   "type": {
+    "en": "Moisturiser",
+    "ar": "مرطب"
+   },
+   "size": {
+    "en": "50 ml",
+    "ar": "50 مل"
+   },
+   "short": {
+    "en": "A whipped gel-cream with three weights of hyaluronic acid for bouncy, weightless hydration under makeup.",
+    "ar": "جل كريمي مخفوق بثلاثة أوزان من حمض الهيالورونيك لترطيب مرن وخفيف تحت المكياج."
+   },
+   "description": {
+    "en": "<p>A whipped gel-cream with three weights of hyaluronic acid for bouncy, weightless hydration under makeup.</p>",
+    "ar": "<p>جل كريمي مخفوق بثلاثة أوزان من حمض الهيالورونيك لترطيب مرن وخفيف تحت المكياج.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.6,
+   "label": "sale",
+   "photos": [
+    "1619451334792-150fd785ee74",
+    "1611930022073-b7a4ba5fcccd"
+   ],
+   "skin_types": [
+    "oily",
+    "combination",
+    "normal"
+   ],
+   "concerns": [
+    "dry-skin"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-018",
+     "option": null,
+     "price": "38.00",
+     "compare_at_price": "44.00",
+     "stock": 50
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "slug": "soft-focus-blush-petal",
+   "brand": "atelier-no7",
+   "category": "face",
+   "root": "makeup",
+   "name": {
+    "en": "Soft-Focus Blush — Petal",
+    "ar": "أحمر خدود سوفت فوكس — بيتال"
+   },
+   "type": {
+    "en": "Blush",
+    "ar": "أحمر خدود"
+   },
+   "size": {
+    "en": "6 g",
+    "ar": "6 غ"
+   },
+   "short": {
+    "en": "A cream-to-powder blush that blurs into the skin for a soft, lit-from-within flush that lasts all day.",
+    "ar": "أحمر خدود يتحول من كريم إلى بودرة ويندمج في البشرة لتورّد ناعم مشرق من الداخل يدوم طوال اليوم."
+   },
+   "description": {
+    "en": "<p>A cream-to-powder blush that blurs into the skin for a soft, lit-from-within flush that lasts all day.</p>",
+    "ar": "<p>أحمر خدود يتحول من كريم إلى بودرة ويندمج في البشرة لتورّد ناعم مشرق من الداخل يدوم طوال اليوم.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Squalane — keeps skin and lips supple through long wear.</li><li>Hyaluronic acid — prevents the finish from settling into lines.</li><li>Mineral pigments — high colour payoff, true to tone.</li></ul>",
+    "ar": "<ul><li>السكوالين — يحافظ على ليونة البشرة والشفاه طوال اليوم.</li><li>حمض الهيالورونيك — يمنع استقرار المنتج في الخطوط.</li><li>أصباغ معدنية — لون غني وصادق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Buildable from sheer to full</li><li>Transfer-resistant, 16-hour wear</li><li>Vegan and cruelty-free</li></ul>",
+    "ar": "<ul><li>قابل للبناء من الشفاف إلى الكامل</li><li>مقاوم للانتقال ويدوم 16 ساعة</li><li>نباتي وخالٍ من القسوة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Dot onto the skin and blend outward with fingertips or a dense brush. Build in thin layers where you need more.</p>",
+    "ar": "<p>ضعي نقاطاً على البشرة ودمجيها نحو الخارج بأطراف الأصابع أو بفرشاة كثيفة. ابني طبقات رقيقة حيث تحتاجين.</p>"
+   },
+   "rating": 4.5,
+   "label": null,
+   "photos": [
+    "1512496015851-a90fb38ba796",
+    "1586495777744-4413f21062fa"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-019",
+     "option": null,
+     "price": "24.00",
+     "compare_at_price": null,
+     "stock": 55
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "slug": "lash-lift-volume-mascara",
+   "brand": "atelier-no7",
+   "category": "eyes",
+   "root": "makeup",
+   "name": {
+    "en": "Lash Lift Volume Mascara",
+    "ar": "ماسكارا لاش ليفت للكثافة"
+   },
+   "type": {
+    "en": "Mascara",
+    "ar": "ماسكارا"
+   },
+   "size": {
+    "en": "9 ml",
+    "ar": "9 مل"
+   },
+   "short": {
+    "en": "A tubing mascara that lifts, lengthens and holds a curl for 24 hours, then slides off with warm water.",
+    "ar": "ماسكارا أنبوبية ترفع الرموش وتطيلها وتثبت الانحناء 24 ساعة، ثم تُزال بالماء الدافئ بسهولة."
+   },
+   "description": {
+    "en": "<p>A tubing mascara that lifts, lengthens and holds a curl for 24 hours, then slides off with warm water.</p>",
+    "ar": "<p>ماسكارا أنبوبية ترفع الرموش وتطيلها وتثبت الانحناء 24 ساعة، ثم تُزال بالماء الدافئ بسهولة.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Squalane — keeps skin and lips supple through long wear.</li><li>Hyaluronic acid — prevents the finish from settling into lines.</li><li>Mineral pigments — high colour payoff, true to tone.</li></ul>",
+    "ar": "<ul><li>السكوالين — يحافظ على ليونة البشرة والشفاه طوال اليوم.</li><li>حمض الهيالورونيك — يمنع استقرار المنتج في الخطوط.</li><li>أصباغ معدنية — لون غني وصادق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Buildable from sheer to full</li><li>Transfer-resistant, 16-hour wear</li><li>Vegan and cruelty-free</li></ul>",
+    "ar": "<ul><li>قابل للبناء من الشفاف إلى الكامل</li><li>مقاوم للانتقال ويدوم 16 ساعة</li><li>نباتي وخالٍ من القسوة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Dot onto the skin and blend outward with fingertips or a dense brush. Build in thin layers where you need more.</p>",
+    "ar": "<p>ضعي نقاطاً على البشرة ودمجيها نحو الخارج بأطراف الأصابع أو بفرشاة كثيفة. ابني طبقات رقيقة حيث تحتاجين.</p>"
+   },
+   "rating": 4.6,
+   "label": "new",
+   "photos": [
+    "1522335789203-aabd1fc54bc9",
+    "1596462502278-27bfdc403348"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-020",
+     "option": null,
+     "price": "21.00",
+     "compare_at_price": null,
+     "stock": 70
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "slug": "glow-lip-oil-honey",
+   "brand": "halcyon",
+   "category": "lips",
+   "root": "makeup",
+   "name": {
+    "en": "Glow Lip Oil — Honey",
+    "ar": "زيت الشفاه اللامع — هني"
+   },
+   "type": {
+    "en": "Lip Oil",
+    "ar": "زيت شفاه"
+   },
+   "size": {
+    "en": "4 ml",
+    "ar": "4 مل"
+   },
+   "short": {
+    "en": "A non-sticky tinted oil with jojoba and rosehip that cushions lips in a sheer honey shine.",
+    "ar": "زيت ملوّن غير لزج بالجوجوبا وثمر الورد يغلّف الشفاه بلمعة عسلية شفافة."
+   },
+   "description": {
+    "en": "<p>A non-sticky tinted oil with jojoba and rosehip that cushions lips in a sheer honey shine.</p>",
+    "ar": "<p>زيت ملوّن غير لزج بالجوجوبا وثمر الورد يغلّف الشفاه بلمعة عسلية شفافة.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Squalane — keeps skin and lips supple through long wear.</li><li>Hyaluronic acid — prevents the finish from settling into lines.</li><li>Mineral pigments — high colour payoff, true to tone.</li></ul>",
+    "ar": "<ul><li>السكوالين — يحافظ على ليونة البشرة والشفاه طوال اليوم.</li><li>حمض الهيالورونيك — يمنع استقرار المنتج في الخطوط.</li><li>أصباغ معدنية — لون غني وصادق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Buildable from sheer to full</li><li>Transfer-resistant, 16-hour wear</li><li>Vegan and cruelty-free</li></ul>",
+    "ar": "<ul><li>قابل للبناء من الشفاف إلى الكامل</li><li>مقاوم للانتقال ويدوم 16 ساعة</li><li>نباتي وخالٍ من القسوة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Dot onto the skin and blend outward with fingertips or a dense brush. Build in thin layers where you need more.</p>",
+    "ar": "<p>ضعي نقاطاً على البشرة ودمجيها نحو الخارج بأطراف الأصابع أو بفرشاة كثيفة. ابني طبقات رقيقة حيث تحتاجين.</p>"
+   },
+   "rating": 4.7,
+   "label": "sale",
+   "photos": [
+    "1586495777744-4413f21062fa",
+    "1512496015851-a90fb38ba796"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-021",
+     "option": null,
+     "price": "18.00",
+     "compare_at_price": "22.00",
+     "stock": 90
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "slug": "camellia-smoothing-conditioner",
+   "brand": "kora",
+   "category": "shampoo-conditioner",
+   "root": "haircare",
+   "name": {
+    "en": "Camellia Smoothing Conditioner",
+    "ar": "بلسم الكاميليا للنعومة"
+   },
+   "type": {
+    "en": "Conditioner",
+    "ar": "بلسم"
+   },
+   "size": {
+    "en": "250 ml",
+    "ar": "250 مل"
+   },
+   "short": {
+    "en": "Camellia oil and rice protein detangle and smooth every strand without weighing fine hair down.",
+    "ar": "زيت الكاميليا وبروتين الأرز يفكّان التشابك وينعّمان كل خصلة دون إثقال الشعر الناعم."
+   },
+   "description": {
+    "en": "<p>Camellia oil and rice protein detangle and smooth every strand without weighing fine hair down.</p>",
+    "ar": "<p>زيت الكاميليا وبروتين الأرز يفكّان التشابك وينعّمان كل خصلة دون إثقال الشعر الناعم.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Rosemary extract — stimulates the scalp and supports density.</li><li>Amla & camellia oils — smooth the cuticle and add shine.</li><li>Bond-building peptides — repair broken disulphide bonds.</li></ul>",
+    "ar": "<ul><li>خلاصة إكليل الجبل — تنشّط فروة الرأس وتدعم الكثافة.</li><li>زيتا الأملا والكاميليا — ينعّمان الشعر ويضيفان لمعاناً.</li><li>ببتيدات بناء الروابط — ترمّم الروابط المتكسرة.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Less breakage after 3 weeks</li><li>Frizz control in humidity</li><li>Colour-safe and sulphate-free</li></ul>",
+    "ar": "<ul><li>تكسر أقل بعد 3 أسابيع</li><li>تحكم بالتجعد في الرطوبة</li><li>آمن على الشعر المصبوغ وخالٍ من الكبريتات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Work through damp or dry lengths, focusing on the ends. Use daily or as an overnight treatment.</p>",
+    "ar": "<p>وزّعيه على الشعر الرطب أو الجاف مع التركيز على الأطراف. استخدميه يومياً أو كعلاج ليلي.</p>"
+   },
+   "rating": 4.6,
+   "label": null,
+   "photos": [
+    "1608571423902-eed4a5ad8108",
+    "1535585209827-a15fcdbc4c2d"
+   ],
+   "skin_types": [],
+   "concerns": [
+    "hair-fall"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-022",
+     "option": null,
+     "price": "24.00",
+     "compare_at_price": null,
+     "stock": 60
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "slug": "overnight-bond-hair-mask",
+   "brand": "kora",
+   "category": "hair-oils-treatments",
+   "root": "haircare",
+   "name": {
+    "en": "Overnight Bond Hair Mask",
+    "ar": "قناع الشعر الليلي لبناء الروابط"
+   },
+   "type": {
+    "en": "Treatment",
+    "ar": "علاج"
+   },
+   "size": {
+    "en": "100 ml",
+    "ar": "100 مل"
+   },
+   "short": {
+    "en": "A leave-in night mask with peptides and amino acids that repairs heat and colour damage while you sleep.",
+    "ar": "قناع ليلي لا يُشطف بالببتيدات والأحماض الأمينية يرمّم أضرار الحرارة والصبغة أثناء نومك."
+   },
+   "description": {
+    "en": "<p>A leave-in night mask with peptides and amino acids that repairs heat and colour damage while you sleep.</p>",
+    "ar": "<p>قناع ليلي لا يُشطف بالببتيدات والأحماض الأمينية يرمّم أضرار الحرارة والصبغة أثناء نومك.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Rosemary extract — stimulates the scalp and supports density.</li><li>Amla & camellia oils — smooth the cuticle and add shine.</li><li>Bond-building peptides — repair broken disulphide bonds.</li></ul>",
+    "ar": "<ul><li>خلاصة إكليل الجبل — تنشّط فروة الرأس وتدعم الكثافة.</li><li>زيتا الأملا والكاميليا — ينعّمان الشعر ويضيفان لمعاناً.</li><li>ببتيدات بناء الروابط — ترمّم الروابط المتكسرة.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Less breakage after 3 weeks</li><li>Frizz control in humidity</li><li>Colour-safe and sulphate-free</li></ul>",
+    "ar": "<ul><li>تكسر أقل بعد 3 أسابيع</li><li>تحكم بالتجعد في الرطوبة</li><li>آمن على الشعر المصبوغ وخالٍ من الكبريتات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Work through damp or dry lengths, focusing on the ends. Use daily or as an overnight treatment.</p>",
+    "ar": "<p>وزّعيه على الشعر الرطب أو الجاف مع التركيز على الأطراف. استخدميه يومياً أو كعلاج ليلي.</p>"
+   },
+   "rating": 4.8,
+   "label": "new",
+   "photos": [
+    "1522337360788-8b13dee7a37e",
+    "1535585209827-a15fcdbc4c2d"
+   ],
+   "skin_types": [],
+   "concerns": [
+    "hair-fall"
+   ],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-023",
+     "option": null,
+     "price": "32.00",
+     "compare_at_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "slug": "oat-honey-hand-cream",
+   "brand": "petal-and-pine",
+   "category": "body-care",
+   "root": "body-care",
+   "name": {
+    "en": "Oat & Honey Hand Cream",
+    "ar": "كريم اليدين بالشوفان والعسل"
+   },
+   "type": {
+    "en": "Hand Care",
+    "ar": "عناية باليدين"
+   },
+   "size": {
+    "en": "75 ml",
+    "ar": "75 مل"
+   },
+   "short": {
+    "en": "Colloidal oat and manuka honey soothe dry, washed-out hands; absorbs in seconds and smells softly of warm milk.",
+    "ar": "الشوفان الغروي وعسل المانوكا يهدئان اليدين الجافتين، يُمتص في ثوانٍ برائحة ناعمة كالحليب الدافئ."
+   },
+   "description": {
+    "en": "<p>Colloidal oat and manuka honey soothe dry, washed-out hands; absorbs in seconds and smells softly of warm milk.</p>",
+    "ar": "<p>الشوفان الغروي وعسل المانوكا يهدئان اليدين الجافتين، يُمتص في ثوانٍ برائحة ناعمة كالحليب الدافئ.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Shea butter — deeply nourishes very dry skin.</li><li>Rosehip oil — rich in vitamins A and C for tone.</li><li>Glycerin — draws in and holds moisture.</li></ul>",
+    "ar": "<ul><li>زبدة الشيا — تغذّي البشرة الجافة جداً بعمق.</li><li>زيت ثمر الورد — غني بفيتاميني A وC لتوحيد اللون.</li><li>الغليسرين — يجذب الرطوبة ويحبسها.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>48-hour moisture</li><li>Absorbs fast, never greasy</li><li>Dermatologist tested</li></ul>",
+    "ar": "<ul><li>ترطيب لمدة 48 ساعة</li><li>يُمتص بسرعة ولا يترك أثراً دهنياً</li><li>مختبر من أطباء الجلد</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Massage over damp skin after the shower, paying attention to elbows, knees and heels.</p>",
+    "ar": "<p>دلّكيه على البشرة الرطبة بعد الاستحمام مع التركيز على المرفقين والركبتين والكعبين.</p>"
+   },
+   "rating": 4.7,
+   "label": null,
+   "photos": [
+    "1612817288484-6f916006741a",
+    "1576426863848-c21f53c60b19"
+   ],
+   "skin_types": [
+    "dry",
+    "sensitive",
+    "normal"
+   ],
+   "concerns": [
+    "dry-skin",
+    "sensitive-skin"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-024",
+     "option": null,
+     "price": "16.00",
+     "compare_at_price": null,
+     "stock": 100
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "slug": "sea-salt-polishing-scrub",
+   "brand": "petal-and-pine",
+   "category": "body-care",
+   "root": "body-care",
+   "name": {
+    "en": "Sea Salt Polishing Scrub",
+    "ar": "مقشّر ملح البحر الملمّع"
+   },
+   "type": {
+    "en": "Scrub",
+    "ar": "مقشّر"
+   },
+   "size": {
+    "en": "250 g",
+    "ar": "250 غ"
+   },
+   "short": {
+    "en": "Fine sea salt in a cushion of almond and coconut oils buffs away dullness and leaves a satin finish.",
+    "ar": "ملح بحر ناعم في طبقة من زيتي اللوز وجوز الهند يزيل البهتان ويترك البشرة بلمسة ساتان."
+   },
+   "description": {
+    "en": "<p>Fine sea salt in a cushion of almond and coconut oils buffs away dullness and leaves a satin finish.</p>",
+    "ar": "<p>ملح بحر ناعم في طبقة من زيتي اللوز وجوز الهند يزيل البهتان ويترك البشرة بلمسة ساتان.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Shea butter — deeply nourishes very dry skin.</li><li>Rosehip oil — rich in vitamins A and C for tone.</li><li>Glycerin — draws in and holds moisture.</li></ul>",
+    "ar": "<ul><li>زبدة الشيا — تغذّي البشرة الجافة جداً بعمق.</li><li>زيت ثمر الورد — غني بفيتاميني A وC لتوحيد اللون.</li><li>الغليسرين — يجذب الرطوبة ويحبسها.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>48-hour moisture</li><li>Absorbs fast, never greasy</li><li>Dermatologist tested</li></ul>",
+    "ar": "<ul><li>ترطيب لمدة 48 ساعة</li><li>يُمتص بسرعة ولا يترك أثراً دهنياً</li><li>مختبر من أطباء الجلد</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Massage over damp skin after the shower, paying attention to elbows, knees and heels.</p>",
+    "ar": "<p>دلّكيه على البشرة الرطبة بعد الاستحمام مع التركيز على المرفقين والركبتين والكعبين.</p>"
+   },
+   "rating": 4.5,
+   "label": "sale",
+   "photos": [
+    "1607602132700-068258431c6c",
+    "1612817288484-6f916006741a"
+   ],
+   "skin_types": [
+    "normal",
+    "oily",
+    "combination"
+   ],
+   "concerns": [],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-025",
+     "option": null,
+     "price": "26.00",
+     "compare_at_price": "32.00",
+     "stock": 45
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "slug": "oud-royale-attar-oil",
+   "brand": "oud-noir",
+   "category": "fragrance",
+   "root": "fragrance",
+   "name": {
+    "en": "Oud Royale Attar Oil",
+    "ar": "زيت عطر عود رويال"
+   },
+   "type": {
+    "en": "Attar",
+    "ar": "عطر زيتي"
+   },
+   "size": {
+    "en": "12 ml",
+    "ar": "12 مل"
+   },
+   "short": {
+    "en": "Aged Cambodian oud, Taif rose and amber in a pure oil base — three drops last from morning to midnight.",
+    "ar": "عود كمبودي معتّق وورد طائفي وعنبر في قاعدة زيتية نقية — ثلاث قطرات تدوم من الصباح حتى منتصف الليل."
+   },
+   "description": {
+    "en": "<p>Aged Cambodian oud, Taif rose and amber in a pure oil base — three drops last from morning to midnight.</p>",
+    "ar": "<p>عود كمبودي معتّق وورد طائفي وعنبر في قاعدة زيتية نقية — ثلاث قطرات تدوم من الصباح حتى منتصف الليل.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Top — saffron, bergamot, pink pepper.</li><li>Heart — jasmine, iris, black tea.</li><li>Base — sandalwood, amber, soft musk.</li></ul>",
+    "ar": "<ul><li>المقدمة — زعفران، برغموت، فلفل وردي.</li><li>القلب — ياسمين، سوسن، شاي أسود.</li><li>القاعدة — صندل، عنبر، مسك ناعم.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>8–10 hour wear on skin</li><li>Hand-blended in small batches</li><li>Refillable bottle</li></ul>",
+    "ar": "<ul><li>ثبات 8–10 ساعات على البشرة</li><li>يُمزج يدوياً بكميات صغيرة</li><li>زجاجة قابلة لإعادة التعبئة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Spray onto pulse points — wrists, neck and behind the ears. Do not rub; let it settle.</p>",
+    "ar": "<p>رشّيه على نقاط النبض — المعصمين والرقبة وخلف الأذنين. لا تفركي، اتركيه يستقر.</p>"
+   },
+   "rating": 4.9,
+   "label": "limited",
+   "photos": [
+    "1594035910387-fea47794261f",
+    "1523293182086-7651a899d37f"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-026",
+     "option": null,
+     "price": "145.00",
+     "compare_at_price": null,
+     "stock": 15
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "slug": "fleur-rose-body-mist",
+   "brand": "maison-lune",
+   "category": "fragrance",
+   "root": "fragrance",
+   "name": {
+    "en": "Fleur Rose Body Mist",
+    "ar": "رذاذ الجسم فلور روز"
+   },
+   "type": {
+    "en": "Body Mist",
+    "ar": "رذاذ جسم"
+   },
+   "size": {
+    "en": "100 ml",
+    "ar": "100 مل"
+   },
+   "short": {
+    "en": "A light veil of rose, lychee and white musk to wear on its own or layer under your favourite parfum.",
+    "ar": "غلالة خفيفة من الورد والليتشي والمسك الأبيض تُستخدم وحدها أو تحت عطرك المفضل."
+   },
+   "description": {
+    "en": "<p>A light veil of rose, lychee and white musk to wear on its own or layer under your favourite parfum.</p>",
+    "ar": "<p>غلالة خفيفة من الورد والليتشي والمسك الأبيض تُستخدم وحدها أو تحت عطرك المفضل.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Top — saffron, bergamot, pink pepper.</li><li>Heart — jasmine, iris, black tea.</li><li>Base — sandalwood, amber, soft musk.</li></ul>",
+    "ar": "<ul><li>المقدمة — زعفران، برغموت، فلفل وردي.</li><li>القلب — ياسمين، سوسن، شاي أسود.</li><li>القاعدة — صندل، عنبر، مسك ناعم.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>8–10 hour wear on skin</li><li>Hand-blended in small batches</li><li>Refillable bottle</li></ul>",
+    "ar": "<ul><li>ثبات 8–10 ساعات على البشرة</li><li>يُمزج يدوياً بكميات صغيرة</li><li>زجاجة قابلة لإعادة التعبئة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Spray onto pulse points — wrists, neck and behind the ears. Do not rub; let it settle.</p>",
+    "ar": "<p>رشّيه على نقاط النبض — المعصمين والرقبة وخلف الأذنين. لا تفركي، اتركيه يستقر.</p>"
+   },
+   "rating": 4.6,
+   "label": "new",
+   "photos": [
+    "1523293182086-7651a899d37f",
+    "1592945403244-b3fbafd7f539"
+   ],
+   "skin_types": [],
+   "concerns": [],
+   "new": true,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-027",
+     "option": null,
+     "price": "38.00",
+     "compare_at_price": null,
+     "stock": 55
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "slug": "jade-facial-roller",
+   "brand": "halcyon",
+   "category": "beauty-tools",
+   "root": "beauty-tools",
+   "name": {
+    "en": "Jade Facial Roller",
+    "ar": "أسطوانة الوجه من حجر اليشم"
+   },
+   "type": {
+    "en": "Facial Tool",
+    "ar": "أداة للوجه"
+   },
+   "size": {
+    "en": "1 piece",
+    "ar": "قطعة واحدة"
+   },
+   "short": {
+    "en": "A cool, dual-ended jade roller that depuffs in the morning and presses serums in at night.",
+    "ar": "أسطوانة يشم باردة بطرفين تخفف الانتفاخ صباحاً وتساعد على امتصاص السيروم ليلاً."
+   },
+   "description": {
+    "en": "<p>A cool, dual-ended jade roller that depuffs in the morning and presses serums in at night.</p>",
+    "ar": "<p>أسطوانة يشم باردة بطرفين تخفف الانتفاخ صباحاً وتساعد على امتصاص السيروم ليلاً.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Material — grade-A stone, hand-polished.</li><li>Finish — smooth, cool to the touch.</li><li>Care — silk pouch included.</li></ul>",
+    "ar": "<ul><li>الخامة — حجر من الدرجة الأولى مصقول يدوياً.</li><li>اللمسة — ناعمة وباردة عند اللمس.</li><li>العناية — كيس حريري مرفق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Depuffs and sculpts</li><li>Helps serums absorb</li><li>Lasts for years</li></ul>",
+    "ar": "<ul><li>يخفف الانتفاخ ويحدد الملامح</li><li>يساعد على امتصاص السيروم</li><li>يدوم لسنوات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Use on oiled or serum-covered skin. Glide outward and upward from the centre of the face, 5 strokes per area.</p>",
+    "ar": "<p>استخدميها على بشرة عليها زيت أو سيروم. مرّريها نحو الخارج والأعلى من وسط الوجه، 5 مرات لكل منطقة.</p>"
+   },
+   "rating": 4.5,
+   "label": null,
+   "photos": [
+    "1515688594390-b649af70d282",
+    "1599305090598-fe179d501227"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "combination",
+    "oily",
+    "sensitive"
+   ],
+   "concerns": [
+    "anti-aging"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-028",
+     "option": null,
+     "price": "28.00",
+     "compare_at_price": null,
+     "stock": 40
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "slug": "wooden-detangling-brush",
+   "brand": "kora",
+   "category": "beauty-tools",
+   "root": "beauty-tools",
+   "name": {
+    "en": "Wooden Detangling Brush",
+    "ar": "فرشاة خشبية لفك التشابك"
+   },
+   "type": {
+    "en": "Hair Tool",
+    "ar": "أداة للشعر"
+   },
+   "size": {
+    "en": "1 piece",
+    "ar": "قطعة واحدة"
+   },
+   "short": {
+    "en": "A beechwood paddle brush with flexible pins that glides through wet or dry hair and massages the scalp.",
+    "ar": "فرشاة مسطحة من خشب الزان بأسنان مرنة تنساب في الشعر المبلل أو الجاف وتدلّك فروة الرأس."
+   },
+   "description": {
+    "en": "<p>A beechwood paddle brush with flexible pins that glides through wet or dry hair and massages the scalp.</p>",
+    "ar": "<p>فرشاة مسطحة من خشب الزان بأسنان مرنة تنساب في الشعر المبلل أو الجاف وتدلّك فروة الرأس.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Material — grade-A stone, hand-polished.</li><li>Finish — smooth, cool to the touch.</li><li>Care — silk pouch included.</li></ul>",
+    "ar": "<ul><li>الخامة — حجر من الدرجة الأولى مصقول يدوياً.</li><li>اللمسة — ناعمة وباردة عند اللمس.</li><li>العناية — كيس حريري مرفق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Depuffs and sculpts</li><li>Helps serums absorb</li><li>Lasts for years</li></ul>",
+    "ar": "<ul><li>يخفف الانتفاخ ويحدد الملامح</li><li>يساعد على امتصاص السيروم</li><li>يدوم لسنوات</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Use on oiled or serum-covered skin. Glide outward and upward from the centre of the face, 5 strokes per area.</p>",
+    "ar": "<p>استخدميها على بشرة عليها زيت أو سيروم. مرّريها نحو الخارج والأعلى من وسط الوجه، 5 مرات لكل منطقة.</p>"
+   },
+   "rating": 4.6,
+   "label": null,
+   "photos": [
+    "1535585209827-a15fcdbc4c2d",
+    "1522337360788-8b13dee7a37e"
+   ],
+   "skin_types": [],
+   "concerns": [
+    "hair-fall"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-029",
+     "option": null,
+     "price": "19.00",
+     "compare_at_price": null,
+     "stock": 60
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "slug": "peptide-eye-contour-cream",
+   "brand": "maison-lune",
+   "category": "moisturisers",
+   "root": "skincare",
+   "name": {
+    "en": "Peptide Eye Contour Cream",
+    "ar": "كريم محيط العين بالببتيدات"
+   },
+   "type": {
+    "en": "Eye Cream",
+    "ar": "كريم عيون"
+   },
+   "size": {
+    "en": "15 ml",
+    "ar": "15 مل"
+   },
+   "short": {
+    "en": "Five peptides and caffeine brighten dark circles and smooth crow’s feet, with a cooling steel applicator.",
+    "ar": "خمسة أنواع من الببتيدات والكافيين تفتّح الهالات الداكنة وتنعّم خطوط محيط العين، مع أداة تطبيق معدنية باردة."
+   },
+   "description": {
+    "en": "<p>Five peptides and caffeine brighten dark circles and smooth crow’s feet, with a cooling steel applicator.</p>",
+    "ar": "<p>خمسة أنواع من الببتيدات والكافيين تفتّح الهالات الداكنة وتنعّم خطوط محيط العين، مع أداة تطبيق معدنية باردة.</p>"
+   },
+   "key_ingredients": {
+    "en": "<ul><li>Niacinamide — refines the look of pores and strengthens the barrier.</li><li>Centella asiatica — soothes redness and supports repair.</li><li>Hyaluronic acid (3 weights) — hydrates at the surface and deeper layers.</li></ul>",
+    "ar": "<ul><li>النياسيناميد — يحسّن مظهر المسام ويقوّي الحاجز.</li><li>السنتيلا الآسيوية — تهدّئ الاحمرار وتدعم الترميم.</li><li>حمض الهيالورونيك (3 أوزان) — يرطّب السطح والطبقات الأعمق.</li></ul>"
+   },
+   "benefits": {
+    "en": "<ul><li>Visibly smoother, more even texture in 4 weeks</li><li>Strengthens the moisture barrier</li><li>Suitable for sensitive skin</li></ul>",
+    "ar": "<ul><li>ملمس أنعم وأكثر توحداً خلال 4 أسابيع</li><li>يقوّي حاجز الرطوبة</li><li>مناسب للبشرة الحساسة</li></ul>"
+   },
+   "how_to_use": {
+    "en": "<p>Apply 2–3 drops to clean skin morning and night, after toner and before moisturiser. Follow with SPF in the morning.</p>",
+    "ar": "<p>ضعي 2–3 قطرات على بشرة نظيفة صباحاً ومساءً بعد التونر وقبل المرطب. استخدمي واقي الشمس صباحاً.</p>"
+   },
+   "rating": 4.7,
+   "label": null,
+   "photos": [
+    "1629198688000-71f23e745b6e",
+    "1620916566398-39f1143ab7be"
+   ],
+   "skin_types": [
+    "dry",
+    "normal",
+    "combination",
+    "sensitive"
+   ],
+   "concerns": [
+    "anti-aging"
+   ],
+   "new": false,
+   "featured": false,
+   "option": null,
+   "variants": [
+    {
+     "sku": "AU-030",
+     "option": null,
+     "price": "44.00",
+     "compare_at_price": null,
+     "stock": 35
+    }
+   ]
+  }
+ ],
+ "combos": [
+  {
+   "slug": "the-glass-skin-ritual",
+   "name": {
+    "en": "The Glass Skin Ritual",
+    "ar": "طقس البشرة الزجاجية"
+   },
+   "tagline": {
+    "en": "K-Beauty · 3 steps",
+    "ar": "كوري · 3 خطوات"
+   },
+   "description": {
+    "en": "Toner, essence and barrier cream for a dewy, translucent finish — morning and night.",
+    "ar": "تونر وإيسنس وكريم حاجز لإطلالة ندية شفافة — صباحاً ومساءً."
+   },
+   "products": [
+    2,
+    11,
+    3
+   ],
+   "save": 25,
+   "category": "skincare"
+  },
+  {
+   "slug": "overnight-renewal-set",
+   "name": {
+    "en": "Overnight Renewal Set",
+    "ar": "مجموعة التجديد الليلي"
+   },
+   "tagline": {
+    "en": "Anti-aging · Night",
+    "ar": "مكافحة التقدم في السن · ليلاً"
+   },
+   "description": {
+    "en": "Retinal serum, vitamin C drops and a rose quartz gua sha to sculpt and resurface while you sleep.",
+    "ar": "سيروم ريتينال وقطرات فيتامين C وغوا شا من الكوارتز الوردي لتحديد الملامح وتجديد البشرة أثناء نومك."
+   },
+   "products": [
+    1,
+    12,
+    10
+   ],
+   "save": 20,
+   "category": "skincare"
+  },
+  {
+   "slug": "signature-scent-soft-skin",
+   "name": {
+    "en": "Signature Scent & Soft Skin",
+    "ar": "العطر المميز والبشرة الناعمة"
+   },
+   "tagline": {
+    "en": "Body & fragrance",
+    "ar": "الجسم والعطر"
+   },
+   "description": {
+    "en": "Ambre Santal layered over rose body butter and neroli wash — a scent that lasts all evening.",
+    "ar": "أمبر سانتال فوق زبدة الجسم بالورد وغسول النيرولي — عطر يدوم طوال المساء."
+   },
+   "products": [
+    9,
+    8,
+    13
+   ],
+   "save": 15,
+   "category": "fragrance"
+  },
+  {
+   "slug": "bright-morning-routine",
+   "name": {
+    "en": "Bright Morning Routine",
+    "ar": "روتين الصباح المشرق"
+   },
+   "tagline": {
+    "en": "Skincare · AM",
+    "ar": "العناية بالبشرة · صباحاً"
+   },
+   "description": {
+    "en": "Vitamin C drops, rice water toner and snail essence for an even, luminous start to the day.",
+    "ar": "قطرات فيتامين C وتونر ماء الأرز وإيسنس الحلزون لبداية يوم بإشراقة متوحدة."
+   },
+   "products": [
+    12,
+    2,
+    11
+   ],
+   "save": 22,
+   "category": "skincare"
+  },
+  {
+   "slug": "everyday-face-kit",
+   "name": {
+    "en": "Everyday Face Kit",
+    "ar": "طقم الوجه اليومي"
+   },
+   "tagline": {
+    "en": "Makeup · Essentials",
+    "ar": "مكياج · أساسيات"
+   },
+   "description": {
+    "en": "A skin-like serum foundation, a velvet rosewood lip and a cooling gua sha for a fresh, sculpted look.",
+    "ar": "كريم أساس سيروم كالبشرة وأحمر شفاه مخملي روزوود وغوا شا منعش لإطلالة نضرة ومحددة."
+   },
+   "products": [
+    5,
+    4,
+    10
+   ],
+   "save": 18,
+   "category": "makeup"
+  },
+  {
+   "slug": "hair-body-reset",
+   "name": {
+    "en": "Hair & Body Reset",
+    "ar": "تجديد الشعر والجسم"
+   },
+   "tagline": {
+    "en": "Haircare · Body",
+    "ar": "العناية بالشعر · الجسم"
+   },
+   "description": {
+    "en": "Scalp-reviving shampoo, bond-repair oil and rose body butter for a full weekend reset.",
+    "ar": "شامبو منعش لفروة الرأس وزيت ترميم الروابط وزبدة جسم بالورد لتجديد كامل في عطلة نهاية الأسبوع."
+   },
+   "products": [
+    22,
+    6,
+    8
+   ],
+   "save": 20,
+   "category": "haircare"
+  },
+  {
+   "slug": "parfum-discovery-duo",
+   "name": {
+    "en": "Parfum Discovery Duo",
+    "ar": "ثنائي اكتشاف العطور"
+   },
+   "tagline": {
+    "en": "Fragrance · Layering",
+    "ar": "عطور · طبقات"
+   },
+   "description": {
+    "en": "Fleur de Thé and Ambre Santal with neroli wash — two signatures, one layered ritual.",
+    "ar": "فلور دو تيه وأمبر سانتال مع غسول النيرولي — بصمتان في طقس واحد متعدد الطبقات."
+   },
+   "products": [
+    14,
+    9,
+    13
+   ],
+   "save": 15,
+   "category": "fragrance"
+  }
+ ],
+ "review_names": [
+  "Amelia R.",
+  "Noor A.",
+  "Priya S.",
+  "Hana K.",
+  "Sofia M.",
+  "Layla H.",
+  "Chloé D.",
+  "Mei L.",
+  "Fatima Z.",
+  "Olivia P.",
+  "Aisha B.",
+  "Yuna C.",
+  "Isabelle T.",
+  "Sara R.",
+  "Zara N."
+ ],
+ "review_texts": [
+  "My skin has honestly never looked this calm. I reach for it every single night.",
+  "Gorgeous texture and it lasts. Already on my second bottle.",
+  "Arrived beautifully wrapped with samples. It feels like a little luxury every day.",
+  "Gentle enough for my sensitive skin — no redness at all after two weeks.",
+  "The scent is subtle and lovely. My partner keeps asking what I’m wearing.",
+  "A real glow after a week. Worth every penny.",
+  "Light, absorbs fast and plays well under makeup.",
+  "Bought it on the quiz recommendation and it was spot on.",
+  "Fast shipping to Dubai and the packaging is recyclable. Love that.",
+  "I was sceptical, but the difference in my texture is real.",
+  "Perfect in hot weather — not heavy or sticky at all.",
+  "Lovely product, I only wish the bottle were bigger!"
+ ]
+}

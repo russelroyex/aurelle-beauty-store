@@ -1,0 +1,110 @@
+{
+ "about": {
+  "type": "about",
+  "contact_form": false,
+  "en": {
+   "title": "About us",
+   "eyebrow": "Our story",
+   "heading": "Beauty, | thoughtfully curated",
+   "intro": "Aurelle began in 2019 with a simple idea: fewer, better formulas — sourced from independent houses and the world’s most considered labs.",
+   "body": "<h2>From a London studio to | 60+ countries</h2><p>Every product on Aurelle is tested by our edit team before it’s listed. We work directly with each house, so everything is authentic, fresh and fairly priced.</p><h2>In numbers</h2><ul><li>120+ | beauty houses</li><li>60+ | countries</li><li>4.9★ | avg. rating</li></ul><h2>What we stand for</h2><ul><li>Clean & cruelty-free | No animal testing, ever — and full ingredient lists on every page.</li><li>100% authentic | Sourced direct from each house. Never grey-market.</li><li>Tested by experts | Our edit team trials every formula before it’s listed.</li><li>Shipped worldwide | Delivered to 60+ countries, with local couriers.</li></ul><h2>Ready to find your ritual?</h2><p>Start with our best sellers, or ask an advisor for a routine built around your skin.</p>"
+  },
+  "ar": {
+   "title": "من نحن",
+   "eyebrow": "قصتنا",
+   "heading": "الجمال، | بعناية واختيار",
+   "intro": "بدأت Aurelle عام 2019 بفكرة بسيطة: تركيبات أقل وأفضل — من دور مستقلة ومن أكثر المختبرات عناية في العالم.",
+   "body": "<h2>من استوديو في لندن إلى | أكثر من 60 دولة</h2><p>يختبر فريق التحرير لدينا كل منتج قبل عرضه. نتعامل مباشرة مع كل دار، لذا كل منتج أصلي وطازج وبسعر عادل.</p><h2>بالأرقام</h2><ul><li>+120 | دار جمال</li><li>+60 | دولة</li><li>4.9★ | متوسط التقييم</li></ul><h2>ما نؤمن به</h2><ul><li>نظيف وخالٍ من القسوة | لا اختبارات على الحيوانات أبداً — وقائمة مكونات كاملة في كل صفحة.</li><li>أصلي 100% | من كل دار مباشرة. لا سوق موازية أبداً.</li><li>مختبر من الخبراء | يجرّب فريقنا كل تركيبة قبل عرضها.</li><li>شحن إلى العالم | إلى أكثر من 60 دولة مع شركات شحن محلية.</li></ul><h2>مستعدة لاكتشاف طقسك؟</h2><p>ابدئي بالأكثر مبيعاً، أو اطلبي من مستشارة روتيناً مصمماً لبشرتك.</p>"
+  }
+ },
+ "contact": {
+  "type": "contact",
+  "contact_form": true,
+  "en": {
+   "title": "Contact",
+   "eyebrow": "Advisors online now",
+   "heading": "Let’s talk | beauty",
+   "intro": "Questions about an order, a product or your skin? Our beauty advisors are here seven days a week.",
+   "body": "<h2>Our studio</h2><p>London · Mon–Sun, 9:00–21:00</p><h2>Quick answers</h2><ul><li>Where is my order? | Track it with your order number on the Track order page.</li><li>Can I change my address? | Yes, until your order ships — reply to your confirmation email.</li><li>Do you offer samples? | Two free samples come with every order.</li></ul>"
+  },
+  "ar": {
+   "title": "تواصلي معنا",
+   "eyebrow": "المستشارات متاحات الآن",
+   "heading": "لنتحدث عن | الجمال",
+   "intro": "لديك سؤال عن طلب أو منتج أو بشرتك؟ مستشارات الجمال لدينا هنا سبعة أيام في الأسبوع.",
+   "body": "<h2>الاستوديو</h2><p>لندن · الاثنين–الأحد، 9:00–21:00</p><h2>إجابات سريعة</h2><ul><li>أين طلبي؟ | تتبعيه برقم الطلب في صفحة تتبع الطلب.</li><li>هل يمكنني تغيير العنوان؟ | نعم، قبل شحن الطلب — ردّي على رسالة التأكيد.</li><li>هل تقدمون عينات؟ | عينتان مجانيتان مع كل طلب.</li></ul>"
+  }
+ },
+ "faq": {
+  "type": "faq",
+  "contact_form": false,
+  "en": {
+   "title": "FAQ",
+   "eyebrow": "Help centre",
+   "heading": "Frequently asked | questions",
+   "intro": "Shipping, returns, payments and products — quick answers to what our customers ask most.",
+   "body": "<h2>Orders & shipping</h2><ul><li>How long does delivery take? | Express delivery takes 2–4 business days and standard 4–8 days, depending on your country. You’ll see an exact estimate at checkout.</li><li>Do you ship internationally? | Yes — to 60+ countries, with free standard delivery on orders over {free}.</li><li>How can I track my order? | Use the Track order page with your order number, or open Orders in your account.</li></ul><h2>Returns & refunds</h2><ul><li>What is your returns policy? | Unopened items can be returned within 30 days. Opened products can be returned within 14 days if they cause a reaction.</li><li>How long do refunds take? | Refunds are issued to your original payment method within 3–5 business days of the return arriving.</li></ul><h2>Products</h2><ul><li>Are your products authentic? | Always. We source directly from each brand or its official distributor — never grey-market.</li><li>Are products cruelty-free? | Every brand we carry is cruelty-free. Vegan formulas are marked on each product page.</li></ul><h2>Payments</h2><ul><li>Which payment methods do you accept? | Visa, Mastercard and Amex (with Apple Pay and Google Pay where your device offers them), PayPal, Tabby to split your payment, and cash on delivery where available.</li><li>Is checkout secure? | Card payments are encrypted and processed by PCI-DSS certified providers; we never see or store your full card number.</li></ul><h2>Account & rewards</h2><ul><li>How do Glow points work? | Earn points on every paid order and spend them at checkout. 500 points take {step} off your bag.</li><li>How do I reset my password? | Click “Forgot password?” on the sign-in page and we’ll email you a reset link.</li></ul>"
+  },
+  "ar": {
+   "title": "الأسئلة الشائعة",
+   "eyebrow": "مركز المساعدة",
+   "heading": "الأسئلة | الشائعة",
+   "intro": "الشحن والإرجاع والدفع والمنتجات — إجابات سريعة لأكثر ما يسأله عملاؤنا.",
+   "body": "<h2>الطلبات والشحن</h2><ul><li>كم يستغرق التوصيل؟ | يستغرق التوصيل السريع 2–4 أيام عمل والعادي 4–8 أيام حسب بلدك. سترين التقدير الدقيق عند الدفع.</li><li>هل تشحنون دولياً؟ | نعم — إلى أكثر من 60 دولة، مع توصيل عادي مجاني للطلبات فوق {free}.</li><li>كيف أتتبع طلبي؟ | استخدمي صفحة تتبع الطلب برقم طلبك، أو افتحي الطلبات في حسابك.</li></ul><h2>الإرجاع والاسترداد</h2><ul><li>ما سياسة الإرجاع لديكم؟ | يمكن إرجاع المنتجات غير المفتوحة خلال 30 يوماً، والمفتوحة خلال 14 يوماً إذا سببت تحسساً.</li><li>كم يستغرق الاسترداد؟ | يُرد المبلغ إلى وسيلة الدفع الأصلية خلال 3–5 أيام عمل من وصول المرتجع.</li></ul><h2>المنتجات</h2><ul><li>هل منتجاتكم أصلية؟ | دائماً. نشتري مباشرة من كل علامة أو من موزعها الرسمي — وليس من السوق الموازية أبداً.</li><li>هل المنتجات خالية من القسوة؟ | كل العلامات التي نبيعها خالية من القسوة، والتركيبات النباتية موضحة في صفحة كل منتج.</li></ul><h2>الدفع</h2><ul><li>ما طرق الدفع المقبولة؟ | فيزا وماستركارد وأمريكان إكسبريس (مع Apple Pay وGoogle Pay حيث يتيحها جهازك)، وPayPal، وتابي لتقسيط الدفعة، والدفع عند الاستلام حيث يتوفر.</li><li>هل الدفع آمن؟ | تُشفَّر مدفوعات البطاقات وتعالجها جهات معتمدة بمعيار PCI-DSS، ولا نرى رقم بطاقتك كاملاً ولا نخزنه.</li></ul><h2>الحساب والمكافآت</h2><ul><li>كيف تعمل نقاط التوهّج؟ | اكسبي نقاطاً مع كل طلب مدفوع واستخدميها عند الدفع. كل 500 نقطة تخصم {step} من سلتك.</li><li>كيف أعيد تعيين كلمة المرور؟ | اضغطي على «نسيت كلمة المرور؟» في صفحة تسجيل الدخول وسنرسل لك رابطاً بالبريد.</li></ul>"
+  }
+ },
+ "privacy-policy": {
+  "type": "legal",
+  "contact_form": false,
+  "en": {
+   "title": "Privacy Policy",
+   "eyebrow": "Legal",
+   "heading": "Privacy Policy",
+   "intro": "How Aurelle collects, uses and protects your personal information when you shop with us anywhere in the world.",
+   "body": "<h2>Information we collect</h2><p>We collect information you give us directly — such as your name, email, shipping address and payment details — and information collected automatically when you browse, like device type and pages viewed.</p><ul><li>Account and order details</li><li>Payment information (processed by certified providers — we never store full card numbers)</li><li>Browsing and cookie data</li></ul><h2>How we use it</h2><p>We use your information to process orders, deliver products, provide customer support, personalise recommendations and, with your consent, send marketing emails.</p><h2>Sharing your data</h2><p>We share data only with partners who help us run the store — couriers, payment providers and analytics tools — under strict data-processing agreements. We never sell your personal data.</p><h2>Cookies</h2><p>We use essential cookies to run the site and optional cookies for analytics and personalisation.</p><h2>Your rights</h2><p>Depending on where you live, you may have the right to access, correct, delete or export your data, and to object to certain processing.</p><ul><li>Request a copy of your data</li><li>Ask us to correct or delete it</li><li>Withdraw marketing consent at any time</li></ul><h2>Contact</h2><p>For any privacy question, email us at {email}.</p>"
+  },
+  "ar": {
+   "title": "سياسة الخصوصية",
+   "eyebrow": "قانوني",
+   "heading": "سياسة الخصوصية",
+   "intro": "كيف تجمع Aurelle معلوماتك الشخصية وتستخدمها وتحميها عندما تتسوقين معنا من أي مكان في العالم.",
+   "body": "<h2>المعلومات التي نجمعها</h2><p>نجمع المعلومات التي تقدمينها مباشرة — مثل اسمك وبريدك وعنوان الشحن وبيانات الدفع — والمعلومات التي تُجمع تلقائياً أثناء التصفح، مثل نوع الجهاز والصفحات التي تزورينها.</p><ul><li>بيانات الحساب والطلبات</li><li>معلومات الدفع (تعالجها جهات معتمدة — لا نخزن أرقام البطاقات كاملة أبداً)</li><li>بيانات التصفح وملفات تعريف الارتباط</li></ul><h2>كيف نستخدمها</h2><p>نستخدم معلوماتك لمعالجة الطلبات وتوصيل المنتجات وتقديم الدعم وتخصيص الترشيحات، وبموافقتك لإرسال رسائل تسويقية.</p><h2>مشاركة بياناتك</h2><p>نشارك البيانات فقط مع شركاء يساعدوننا في تشغيل المتجر — شركات الشحن ومزودي الدفع وأدوات التحليل — بموجب اتفاقيات صارمة لمعالجة البيانات. لا نبيع بياناتك الشخصية أبداً.</p><h2>ملفات تعريف الارتباط</h2><p>نستخدم ملفات أساسية لتشغيل الموقع وملفات اختيارية للتحليل والتخصيص.</p><h2>حقوقك</h2><p>حسب مكان إقامتك، قد يحق لك الاطلاع على بياناتك أو تصحيحها أو حذفها أو تصديرها، والاعتراض على بعض أنواع المعالجة.</p><ul><li>طلب نسخة من بياناتك</li><li>طلب تصحيحها أو حذفها</li><li>سحب موافقتك على التسويق في أي وقت</li></ul><h2>التواصل</h2><p>لأي سؤال عن الخصوصية، راسلينا على {email}.</p>"
+  }
+ },
+ "terms-and-conditions": {
+  "type": "legal",
+  "contact_form": false,
+  "en": {
+   "title": "Terms & Conditions",
+   "eyebrow": "Legal",
+   "heading": "Terms & Conditions",
+   "intro": "The terms that apply when you browse, create an account or place an order with Aurelle.",
+   "body": "<h2>Using our site</h2><p>By using this site you agree to these terms. You must be at least 16 years old to create an account or place an order.</p><h2>Orders & pricing</h2><p>All orders are subject to availability and confirmation. Prices are shown in your selected currency and include VAT where applicable.</p><ul><li>We may cancel orders with pricing errors and refund you in full</li><li>Promotions cannot be combined unless stated</li></ul><h2>Payment</h2><p>We accept major cards, PayPal, Tabby and cash on delivery in eligible regions, subject to provider approval.</p><h2>Shipping & delivery</h2><p>Delivery times are estimates. If a parcel is lost or damaged in transit, contact us within 14 days.</p><h2>Returns & refunds</h2><p>Unopened products may be returned within 30 days; opened products within 14 days if they cause a reaction. Refunds are issued to the original payment method.</p><h2>Liability</h2><p>To the extent permitted by law, our liability is limited to the value of your order. Nothing in these terms limits your statutory consumer rights.</p>"
+  },
+  "ar": {
+   "title": "الشروط والأحكام",
+   "eyebrow": "قانوني",
+   "heading": "الشروط والأحكام",
+   "intro": "الشروط التي تسري عندما تتصفحين أو تنشئين حساباً أو تطلبين من Aurelle.",
+   "body": "<h2>استخدام موقعنا</h2><p>باستخدامك هذا الموقع فإنك توافقين على هذه الشروط. يجب ألا يقل عمرك عن 16 عاماً لإنشاء حساب أو تقديم طلب.</p><h2>الطلبات والأسعار</h2><p>جميع الطلبات خاضعة للتوفر والتأكيد. تُعرض الأسعار بالعملة التي تختارينها وتشمل ضريبة القيمة المضافة حيث تنطبق.</p><ul><li>قد نلغي الطلبات التي فيها أخطاء في الأسعار ونرد المبلغ كاملاً</li><li>لا يمكن الجمع بين العروض ما لم يُذكر ذلك</li></ul><h2>الدفع</h2><p>نقبل البطاقات الرئيسية وPayPal وتابي والدفع عند الاستلام في المناطق المؤهلة، وفق موافقة مزود الخدمة.</p><h2>الشحن والتوصيل</h2><p>مواعيد التوصيل تقديرية. إذا فُقدت شحنة أو تلفت أثناء النقل، تواصلي معنا خلال 14 يوماً.</p><h2>الإرجاع والاسترداد</h2><p>يمكن إرجاع المنتجات غير المفتوحة خلال 30 يوماً، والمفتوحة خلال 14 يوماً إذا سببت تحسساً. يُرد المبلغ إلى وسيلة الدفع الأصلية.</p><h2>المسؤولية</h2><p>في الحدود التي يسمح بها القانون، تقتصر مسؤوليتنا على قيمة طلبك. لا شيء في هذه الشروط يحد من حقوقك القانونية كمستهلكة.</p>"
+  }
+ },
+ "shipping-returns": {
+  "type": "legal",
+  "contact_form": false,
+  "en": {
+   "title": "Shipping & Returns",
+   "eyebrow": "Legal",
+   "heading": "Shipping & Returns",
+   "intro": "Where we deliver, what it costs and how to send something back.",
+   "body": "<h2>Delivery</h2><p>Standard delivery is {flat}, and free on orders over {free}. Express delivery is {express}. You’ll see every option for your address at checkout.</p><h2>Returns</h2><p>Start a return from your order page within 30 days. Unopened products are refunded in full; opened products within 14 days if they cause a reaction.</p><ul><li>Pack the items securely</li><li>Attach the label we email you</li><li>Refunds in 3–5 business days after arrival</li></ul>"
+  },
+  "ar": {
+   "title": "الشحن والإرجاع",
+   "eyebrow": "قانوني",
+   "heading": "الشحن والإرجاع",
+   "intro": "أين نوصل، وكم يكلف، وكيف ترجعين منتجاً.",
+   "body": "<h2>التوصيل</h2><p>التوصيل العادي بسعر {flat}، ومجاني للطلبات فوق {free}. التوصيل السريع بسعر {express}. سترين كل الخيارات المتاحة لعنوانك عند الدفع.</p><h2>الإرجاع</h2><p>ابدئي الإرجاع من صفحة طلبك خلال 30 يوماً. المنتجات غير المفتوحة يُرد ثمنها كاملاً، والمفتوحة خلال 14 يوماً إذا سببت تحسساً.</p><ul><li>غلّفي المنتجات بإحكام</li><li>ألصقي الملصق الذي نرسله بالبريد</li><li>يُرد المبلغ خلال 3–5 أيام عمل من الوصول</li></ul>"
+  }
+ }
+}

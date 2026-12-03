@@ -1,0 +1,156 @@
+erDiagram
+  users {
+    bigint id PK
+    varchar name
+    varchar email
+    varchar google_id
+    varchar apple_id
+    varchar stripe_customer_id
+  }
+  customer_addresses {
+    bigint id PK
+    bigint user_id FK
+    varchar name
+  }
+  orders {
+    bigint id PK
+    varchar number
+    bigint user_id FK
+    varchar status
+    varchar payment_status
+    varchar email
+  }
+  order_items {
+    bigint id PK
+    bigint order_id FK
+    bigint product_id FK
+    bigint product_variant_id FK
+    longtext name
+    varchar sku
+  }
+  payments {
+    bigint id PK
+    bigint order_id FK
+    varchar status
+  }
+  fulfillments {
+    bigint id PK
+    bigint order_id FK
+    bigint admin_id FK
+  }
+  refunds {
+    bigint id PK
+    bigint order_id FK
+    bigint admin_id FK
+  }
+  return_requests {
+    bigint id PK
+    varchar number
+    bigint order_id FK
+    varchar status
+  }
+  products {
+    bigint id PK
+    longtext name
+    varchar slug
+    varchar status
+    bigint brand_id FK
+  }
+  product_variants {
+    bigint id PK
+    bigint product_id FK
+    varchar sku
+    decimal price
+    bigint media_id FK
+  }
+  categories {
+    bigint id PK
+    bigint parent_id FK
+    longtext name
+    varchar slug
+    bigint image_id FK
+  }
+  brands {
+    bigint id PK
+    longtext name
+    varchar slug
+    bigint image_id FK
+  }
+  product_reviews {
+    bigint id PK
+    bigint product_id FK
+    bigint user_id FK
+    varchar name
+    tinyint rating
+    varchar status
+  }
+  reward_points {
+    bigint id PK
+    bigint user_id FK
+    bigint order_id FK
+    bigint admin_id FK
+    int points
+  }
+  combos {
+    bigint id PK
+    longtext name
+    varchar slug
+    decimal price
+    bigint category_id FK
+    bigint image_id FK
+  }
+  combo_items {
+    bigint id PK
+    bigint combo_id FK
+    bigint product_id FK
+  }
+  carts {
+    bigint id PK
+    bigint user_id FK
+    varchar email
+  }
+  cart_items {
+    bigint id PK
+    bigint cart_id FK
+    bigint product_variant_id FK
+  }
+  discounts {
+    bigint id PK
+  }
+  wishlist_items {
+    bigint id PK
+    bigint user_id FK
+    bigint product_id FK
+  }
+  admins {
+    bigint id PK
+    varchar name
+    varchar email
+  }
+  admins ||--o{ fulfillments : "admin_id"
+  admins ||--o{ refunds : "admin_id"
+  admins ||--o{ reward_points : "admin_id"
+  brands ||--o{ products : "brand_id"
+  carts ||--o{ cart_items : "cart_id"
+  categories ||--o{ categories : "parent_id"
+  categories ||--o{ combos : "category_id"
+  combos ||--o{ combo_items : "combo_id"
+  orders ||--o{ fulfillments : "order_id"
+  orders ||--o{ order_items : "order_id"
+  orders ||--o{ payments : "order_id"
+  orders ||--o{ refunds : "order_id"
+  orders ||--o{ return_requests : "order_id"
+  orders ||--o{ reward_points : "order_id"
+  product_variants ||--o{ cart_items : "product_variant_id"
+  product_variants ||--o{ order_items : "product_variant_id"
+  products ||--o{ combo_items : "product_id"
+  products ||--o{ order_items : "product_id"
+  products ||--o{ product_reviews : "product_id"
+  products ||--o{ product_variants : "product_id"
+  products ||--o{ wishlist_items : "product_id"
+  users ||--o{ carts : "user_id"
+  users ||--o{ customer_addresses : "user_id"
+  users ||--o{ orders : "user_id"
+  users ||--o{ product_reviews : "user_id"
+  users ||--o{ reward_points : "user_id"
+  users ||--o{ wishlist_items : "user_id"

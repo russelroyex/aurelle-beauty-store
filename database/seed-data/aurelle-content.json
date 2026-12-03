@@ -1,0 +1,1319 @@
+{
+ "menus": {
+  "header": [
+   "Header",
+   [
+    [
+     {
+      "en": "Home",
+      "ar": "الرئيسية"
+     },
+     "/"
+    ],
+    [
+     {
+      "en": "Skincare",
+      "ar": "العناية بالبشرة"
+     },
+     "/collections/skincare"
+    ],
+    [
+     {
+      "en": "Makeup",
+      "ar": "المكياج"
+     },
+     "/collections/makeup"
+    ],
+    [
+     {
+      "en": "Haircare",
+      "ar": "العناية بالشعر"
+     },
+     "/collections/haircare"
+    ],
+    [
+     {
+      "en": "Body Care",
+      "ar": "العناية بالجسم"
+     },
+     "/collections/body-care"
+    ],
+    [
+     {
+      "en": "Fragrance",
+      "ar": "العطور"
+     },
+     "/collections/fragrance"
+    ],
+    [
+     {
+      "en": "Brands",
+      "ar": "العلامات"
+     },
+     "/brands"
+    ],
+    [
+     {
+      "en": "New Arrivals",
+      "ar": "وصل حديثاً"
+     },
+     "/collections/new-in"
+    ],
+    [
+     {
+      "en": "Best Sellers",
+      "ar": "الأكثر مبيعاً"
+     },
+     "/shop?sort=rating"
+    ],
+    [
+     {
+      "en": "Sale",
+      "ar": "التخفيضات"
+     },
+     "/offers"
+    ]
+   ]
+  ],
+  "mega-2": [
+   "Mega menu — Skincare",
+   [
+    [
+     {
+      "en": "Category",
+      "ar": "الفئة"
+     },
+     "/collections/skincare",
+     [
+      [
+       {
+        "en": "Cleansers",
+        "ar": "المنظفات"
+       },
+       "/collections/cleansers"
+      ],
+      [
+       {
+        "en": "Toners & Essences",
+        "ar": "التونر والإيسنس"
+       },
+       "/collections/toners-essences"
+      ],
+      [
+       {
+        "en": "Serums",
+        "ar": "السيرومات"
+       },
+       "/collections/serums"
+      ],
+      [
+       {
+        "en": "Moisturisers",
+        "ar": "المرطبات"
+       },
+       "/collections/moisturisers"
+      ],
+      [
+       {
+        "en": "Masks",
+        "ar": "الأقنعة"
+       },
+       "/collections/masks"
+      ],
+      [
+       {
+        "en": "Sun Care",
+        "ar": "الحماية من الشمس"
+       },
+       "/collections/sun-care"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Concern",
+      "ar": "المشكلة"
+     },
+     "/shop",
+     [
+      [
+       {
+        "en": "Acne & Blemishes",
+        "ar": "حب الشباب والشوائب"
+       },
+       "/shop?concern=acne-blemishes"
+      ],
+      [
+       {
+        "en": "Dry Skin",
+        "ar": "البشرة الجافة"
+       },
+       "/shop?concern=dry-skin"
+      ],
+      [
+       {
+        "en": "Anti-Aging",
+        "ar": "مكافحة التقدم في السن"
+       },
+       "/shop?concern=anti-aging"
+      ],
+      [
+       {
+        "en": "Dark Spots",
+        "ar": "البقع الداكنة"
+       },
+       "/shop?concern=dark-spots"
+      ],
+      [
+       {
+        "en": "Sensitive Skin",
+        "ar": "البشرة الحساسة"
+       },
+       "/shop?concern=sensitive-skin"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Discover",
+      "ar": "اكتشفي"
+     },
+     "/shop",
+     [
+      [
+       {
+        "en": "K-Beauty",
+        "ar": "الجمال الكوري"
+       },
+       "/brands/seoul-dew"
+      ],
+      [
+       {
+        "en": "Best sellers",
+        "ar": "الأكثر مبيعاً"
+       },
+       "/shop?sort=rating"
+      ],
+      [
+       {
+        "en": "Combo packages",
+        "ar": "باقات المجموعات"
+       },
+       "/combos"
+      ],
+      [
+       {
+        "en": "Sale",
+        "ar": "التخفيضات"
+       },
+       "/offers"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "mega-3": [
+   "Mega menu — Makeup",
+   [
+    [
+     {
+      "en": "Face",
+      "ar": "الوجه"
+     },
+     "/collections/face",
+     [
+      [
+       {
+        "en": "Foundation",
+        "ar": "كريم الأساس"
+       },
+       "/search?q=foundation"
+      ],
+      [
+       {
+        "en": "Blush",
+        "ar": "أحمر الخدود"
+       },
+       "/search?q=blush"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Eyes & Lips",
+      "ar": "العيون والشفاه"
+     },
+     "/collections/lips",
+     [
+      [
+       {
+        "en": "Mascara",
+        "ar": "الماسكارا"
+       },
+       "/collections/eyes"
+      ],
+      [
+       {
+        "en": "Lipstick",
+        "ar": "أحمر الشفاه"
+       },
+       "/collections/lips"
+      ],
+      [
+       {
+        "en": "Lip Oil",
+        "ar": "زيت الشفاه"
+       },
+       "/search?q=lip+oil"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Discover",
+      "ar": "اكتشفي"
+     },
+     "/collections/makeup",
+     [
+      [
+       {
+        "en": "New in makeup",
+        "ar": "جديد المكياج"
+       },
+       "/collections/makeup?sort=newest"
+      ],
+      [
+       {
+        "en": "Everyday Face Kit",
+        "ar": "طقم الوجه اليومي"
+       },
+       "/combos"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "mega-4": [
+   "Mega menu — Haircare",
+   [
+    [
+     {
+      "en": "Category",
+      "ar": "الفئة"
+     },
+     "/collections/haircare",
+     [
+      [
+       {
+        "en": "Shampoo & Conditioner",
+        "ar": "الشامبو والبلسم"
+       },
+       "/collections/shampoo-conditioner"
+      ],
+      [
+       {
+        "en": "Oils & Treatments",
+        "ar": "الزيوت والعلاجات"
+       },
+       "/collections/hair-oils-treatments"
+      ],
+      [
+       {
+        "en": "Tools",
+        "ar": "الأدوات"
+       },
+       "/collections/beauty-tools"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Concern",
+      "ar": "المشكلة"
+     },
+     "/shop",
+     [
+      [
+       {
+        "en": "Hair Fall",
+        "ar": "تساقط الشعر"
+       },
+       "/shop?concern=hair-fall"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "mega-5": [
+   "Mega menu — Body Care",
+   [
+    [
+     {
+      "en": "Category",
+      "ar": "الفئة"
+     },
+     "/collections/body-care",
+     [
+      [
+       {
+        "en": "Body Wash",
+        "ar": "غسول الجسم"
+       },
+       "/search?q=wash"
+      ],
+      [
+       {
+        "en": "Body Butter",
+        "ar": "زبدة الجسم"
+       },
+       "/search?q=butter"
+      ],
+      [
+       {
+        "en": "Scrubs",
+        "ar": "المقشرات"
+       },
+       "/search?q=scrub"
+      ],
+      [
+       {
+        "en": "Hand Care",
+        "ar": "العناية باليدين"
+       },
+       "/search?q=hand"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Concern",
+      "ar": "المشكلة"
+     },
+     "/shop",
+     [
+      [
+       {
+        "en": "Dry Skin",
+        "ar": "البشرة الجافة"
+       },
+       "/shop?concern=dry-skin"
+      ],
+      [
+       {
+        "en": "Sensitive Skin",
+        "ar": "البشرة الحساسة"
+       },
+       "/shop?concern=sensitive-skin"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "mega-6": [
+   "Mega menu — Fragrance",
+   [
+    [
+     {
+      "en": "Category",
+      "ar": "الفئة"
+     },
+     "/collections/fragrance",
+     [
+      [
+       {
+        "en": "Eau de Parfum",
+        "ar": "أو دو بارفان"
+       },
+       "/search?q=parfum"
+      ],
+      [
+       {
+        "en": "Attar & Oils",
+        "ar": "العطور الزيتية"
+       },
+       "/search?q=attar"
+      ],
+      [
+       {
+        "en": "Body Mists",
+        "ar": "رذاذ الجسم"
+       },
+       "/search?q=mist"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Discover",
+      "ar": "اكتشفي"
+     },
+     "/combos",
+     [
+      [
+       {
+        "en": "Discovery sets",
+        "ar": "مجموعات الاكتشاف"
+       },
+       "/combos"
+      ],
+      [
+       {
+        "en": "Gift sets",
+        "ar": "مجموعات الهدايا"
+       },
+       "/combos"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "mega-7": [
+   "Mega menu — Brands",
+   [
+    [
+     {
+      "en": "Skincare houses",
+      "ar": "دور العناية بالبشرة"
+     },
+     "/brands",
+     [
+      [
+       {
+        "en": "Maison Lune",
+        "ar": "Maison Lune"
+       },
+       "/brands/maison-lune"
+      ],
+      [
+       {
+        "en": "Seoul Dew",
+        "ar": "Seoul Dew"
+       },
+       "/brands/seoul-dew"
+      ],
+      [
+       {
+        "en": "Verdant",
+        "ar": "Verdant"
+       },
+       "/brands/verdant"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Makeup & hair",
+      "ar": "المكياج والشعر"
+     },
+     "/brands",
+     [
+      [
+       {
+        "en": "Atelier Nº7",
+        "ar": "Atelier Nº7"
+       },
+       "/brands/atelier-no7"
+      ],
+      [
+       {
+        "en": "Kōra",
+        "ar": "Kōra"
+       },
+       "/brands/kora"
+      ],
+      [
+       {
+        "en": "Halcyon",
+        "ar": "Halcyon"
+       },
+       "/brands/halcyon"
+      ]
+     ]
+    ],
+    [
+     {
+      "en": "Body & scent",
+      "ar": "الجسم والعطور"
+     },
+     "/brands",
+     [
+      [
+       {
+        "en": "Petal & Pine",
+        "ar": "Petal & Pine"
+       },
+       "/brands/petal-and-pine"
+      ],
+      [
+       {
+        "en": "Oud Noir",
+        "ar": "Oud Noir"
+       },
+       "/brands/oud-noir"
+      ],
+      [
+       {
+        "en": "All brands",
+        "ar": "كل العلامات"
+       },
+       "/brands"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "search-trending": [
+   "Search — trending",
+   [
+    [
+     {
+      "en": "vitamin C serum",
+      "ar": "سيروم فيتامين C"
+     },
+     "/search?q=vitamin+c"
+    ],
+    [
+     {
+      "en": "snail mucin",
+      "ar": "مخاط الحلزون"
+     },
+     "/search?q=snail"
+    ],
+    [
+     {
+      "en": "rose body butter",
+      "ar": "زبدة الجسم بالورد"
+     },
+     "/search?q=rose"
+    ],
+    [
+     {
+      "en": "K-Beauty toner",
+      "ar": "تونر كوري"
+     },
+     "/search?q=toner"
+    ],
+    [
+     {
+      "en": "amber perfume",
+      "ar": "عطر العنبر"
+     },
+     "/search?q=amber"
+    ],
+    [
+     {
+      "en": "hair oil",
+      "ar": "زيت الشعر"
+     },
+     "/search?q=hair+oil"
+    ]
+   ]
+  ],
+  "footer-shop": [
+   "Footer — Shop",
+   [
+    [
+     {
+      "en": "Skincare",
+      "ar": "العناية بالبشرة"
+     },
+     "/collections/skincare"
+    ],
+    [
+     {
+      "en": "Makeup",
+      "ar": "المكياج"
+     },
+     "/collections/makeup"
+    ],
+    [
+     {
+      "en": "Fragrance",
+      "ar": "العطور"
+     },
+     "/collections/fragrance"
+    ],
+    [
+     {
+      "en": "New Arrivals",
+      "ar": "وصل حديثاً"
+     },
+     "/collections/new-in"
+    ],
+    [
+     {
+      "en": "Sale",
+      "ar": "التخفيضات"
+     },
+     "/offers"
+    ]
+   ]
+  ],
+  "footer-care": [
+   "Footer — Customer care",
+   [
+    [
+     {
+      "en": "Customer Service",
+      "ar": "خدمة العملاء"
+     },
+     "/pages/contact"
+    ],
+    [
+     {
+      "en": "Shipping & Returns",
+      "ar": "الشحن والإرجاع"
+     },
+     "/pages/shipping-returns"
+    ],
+    [
+     {
+      "en": "FAQ",
+      "ar": "الأسئلة الشائعة"
+     },
+     "/pages/faq"
+    ],
+    [
+     {
+      "en": "Track order",
+      "ar": "تتبع الطلب"
+     },
+     "/track-order"
+    ],
+    [
+     {
+      "en": "Contact",
+      "ar": "تواصلي معنا"
+     },
+     "/pages/contact"
+    ]
+   ]
+  ],
+  "footer-brand": [
+   "Footer — Aurelle",
+   [
+    [
+     {
+      "en": "About Us",
+      "ar": "من نحن"
+     },
+     "/pages/about"
+    ],
+    [
+     {
+      "en": "The Journal",
+      "ar": "المجلة"
+     },
+     "/journal"
+    ],
+    [
+     {
+      "en": "Brand Directory",
+      "ar": "دليل العلامات"
+     },
+     "/brands"
+    ],
+    [
+     {
+      "en": "Privacy Policy",
+      "ar": "سياسة الخصوصية"
+     },
+     "/pages/privacy-policy"
+    ],
+    [
+     {
+      "en": "Terms & Conditions",
+      "ar": "الشروط والأحكام"
+     },
+     "/pages/terms-and-conditions"
+    ]
+   ]
+  ],
+  "footer-trust": [
+   "Footer — moving strip",
+   [
+    [
+     {
+      "en": "Cruelty-free",
+      "ar": "خالٍ من القسوة"
+     },
+     "#"
+    ],
+    [
+     {
+      "en": "100% authentic",
+      "ar": "أصلي 100%"
+     },
+     "#"
+    ],
+    [
+     {
+      "en": "Dermatologist tested",
+      "ar": "مختبر من أطباء الجلد"
+     },
+     "#"
+    ],
+    [
+     {
+      "en": "Recyclable packaging",
+      "ar": "تغليف قابل لإعادة التدوير"
+     },
+     "#"
+    ],
+    [
+     {
+      "en": "Ships to 60+ countries",
+      "ar": "نشحن إلى أكثر من 60 دولة"
+     },
+     "#"
+    ],
+    [
+     {
+      "en": "30-day easy returns",
+      "ar": "إرجاع سهل خلال 30 يوماً"
+     },
+     "#"
+    ]
+   ]
+  ],
+  "home-luxe": [
+   "Homepage — luxe highlights",
+   [
+    [
+     {
+      "en": "Heirloom fragrances | Long-lasting eau de parfums",
+      "ar": "عطور موروثة | عطور أو دو بارفان تدوم طويلاً"
+     },
+     "/collections/fragrance"
+    ],
+    [
+     {
+      "en": "Silk-finish creams | Rich textures, light on skin",
+      "ar": "كريمات بلمسة حريرية | قوام غني وخفيف على البشرة"
+     },
+     "/collections/moisturisers"
+    ],
+    [
+     {
+      "en": "Sculpting tools | Rose quartz & jade rituals",
+      "ar": "أدوات النحت | طقوس الكوارتز الوردي واليشم"
+     },
+     "/collections/beauty-tools"
+    ]
+   ]
+  ]
+ },
+ "hero": [
+  {
+   "eyebrow": {
+    "en": "Skincare sale",
+    "ar": "تخفيضات العناية بالبشرة"
+   },
+   "title": {
+    "en": "Up to 30% off glow serums",
+    "ar": "خصم حتى 30% على سيرومات الإشراقة"
+   },
+   "text": {
+    "en": "Vitamin C, niacinamide and hyaluronic heroes for brighter, bouncier skin. | Up to | 30% | 18",
+    "ar": "أبطال فيتامين C والنياسيناميد والهيالورونيك لبشرة أكثر إشراقاً ومرونة. | حتى | 30% | 18"
+   },
+   "button": {
+    "en": "Shop skincare",
+    "ar": "تسوّقي العناية بالبشرة"
+   },
+   "url": "/collections/skincare",
+   "photo": "1620916566398-39f1143ab7be"
+  },
+  {
+   "eyebrow": {
+    "en": "K-Beauty week",
+    "ar": "أسبوع الجمال الكوري"
+   },
+   "title": {
+    "en": "K-Beauty: buy 2, get 1 free",
+    "ar": "الجمال الكوري: اشتري 2 واحصلي على 1 مجاناً"
+   },
+   "text": {
+    "en": "Essences, toners and sheet masks from Seoul’s most-loved houses. | Offer | 3 for 2 | 14",
+    "ar": "إيسنس وتونر وأقنعة من أشهر دور الجمال في سيول. | عرض | 3 بسعر 2 | 14"
+   },
+   "button": {
+    "en": "Shop K-Beauty",
+    "ar": "تسوّقي الجمال الكوري"
+   },
+   "url": "/brands/seoul-dew",
+   "photo": "1601049541289-9b1b7bbbfe19"
+  },
+  {
+   "eyebrow": {
+    "en": "New fragrance",
+    "ar": "عطر جديد"
+   },
+   "title": {
+    "en": "A free travel spray with every new scent",
+    "ar": "عطر سفر مجاني مع كل عطر جديد"
+   },
+   "text": {
+    "en": "Rare ouds, florals and skin musks — find your signature. | Free | Gift | 48",
+    "ar": "عود نادر وأزهار ومسك للبشرة — اكتشفي بصمتك. | مجاناً | هدية | 48"
+   },
+   "button": {
+    "en": "Shop fragrance",
+    "ar": "تسوّقي العطور"
+   },
+   "url": "/collections/fragrance",
+   "photo": "1523293182086-7651a899d37f"
+  }
+ ],
+ "promo": [
+  {
+   "eyebrow": {
+    "en": "Flash sale",
+    "ar": "تخفيضات خاطفة"
+   },
+   "title": {
+    "en": "Up to 40% off | Cult favourites",
+    "ar": "خصم حتى 40% | المفضلات الشهيرة"
+   },
+   "text": {
+    "en": "",
+    "ar": ""
+   },
+   "button": {
+    "en": "",
+    "ar": ""
+   },
+   "url": "/offers",
+   "photo": "1596462502278-27bfdc403348"
+  },
+  {
+   "eyebrow": {
+    "en": "Gift sets",
+    "ar": "مجموعات الهدايا"
+   },
+   "title": {
+    "en": "Combo sets — save up to 25%",
+    "ar": "مجموعات الكومبو — وفّري حتى 25%"
+   },
+   "text": {
+    "en": "",
+    "ar": ""
+   },
+   "button": {
+    "en": "Shop combo sets",
+    "ar": "تسوّقي المجموعات"
+   },
+   "url": "/combos",
+   "photo": "1611930022073-b7a4ba5fcccd"
+  },
+  {
+   "eyebrow": {
+    "en": "K-Beauty week",
+    "ar": "أسبوع الجمال الكوري"
+   },
+   "title": {
+    "en": "Buy 2, get the 3rd free",
+    "ar": "اشتري 2 واحصلي على الثالث مجاناً"
+   },
+   "text": {
+    "en": "Essences, toners and creams from Seoul — the lowest-priced item is on us. | 3 | for | 2 |",
+    "ar": "إيسنس وتونر وكريمات من سيول — القطعة الأقل سعراً علينا. | 3 | بسعر | 2 |"
+   },
+   "button": {
+    "en": "Shop K-Beauty",
+    "ar": "تسوّقي الجمال الكوري"
+   },
+   "url": "/brands/seoul-dew",
+   "photo": "1608248543803-ba4f8c70ae0b"
+  },
+  {
+   "eyebrow": {
+    "en": "Fragrance edit",
+    "ar": "مختارات العطور"
+   },
+   "title": {
+    "en": "Every perfume, 20% off",
+    "ar": "خصم 20% على كل العطور"
+   },
+   "text": {
+    "en": "Rare ouds, soft florals and skin musks — apply the code at checkout. | 20 | % | off | SCENT20",
+    "ar": "عود نادر وأزهار ناعمة ومسك للبشرة — استخدمي الرمز عند الدفع. | 20 | % | خصم | SCENT20"
+   },
+   "button": {
+    "en": "Shop",
+    "ar": "تسوّقي"
+   },
+   "url": "/collections/fragrance",
+   "photo": "1594035910387-fea47794261f"
+  },
+  {
+   "eyebrow": {
+    "en": "Free delivery",
+    "ar": "توصيل مجاني"
+   },
+   "title": {
+    "en": "Free delivery over {free}",
+    "ar": "توصيل مجاني للطلبات فوق {free}"
+   },
+   "text": {
+    "en": "Every order over {free} ships free, with duties prepaid to most countries. | Free | on | {free}+ |",
+    "ar": "كل طلب فوق {free} يُشحن مجاناً مع رسوم جمركية مدفوعة لمعظم الدول. | مجاناً | فوق | {free} |"
+   },
+   "button": {
+    "en": "Start shopping",
+    "ar": "ابدئي التسوق"
+   },
+   "url": "/shop",
+   "photo": "1576426863848-c21f53c60b19"
+  },
+  {
+   "eyebrow": {
+    "en": "The Luxe collection",
+    "ar": "مجموعة الفخامة"
+   },
+   "title": {
+    "en": "A little luxury | every day",
+    "ar": "لمسة من الفخامة | كل يوم"
+   },
+   "text": {
+    "en": "Heirloom fragrances, silk-finish creams and sculpting tools — gift-wrapped and hand-finished.",
+    "ar": "عطور موروثة وكريمات بلمسة حريرية وأدوات للنحت — مغلفة كهدية ومشطّبة يدوياً."
+   },
+   "button": {
+    "en": "Explore the collection",
+    "ar": "استكشفي المجموعة"
+   },
+   "url": "/collections/fragrance",
+   "photo": "1620916566398-39f1143ab7be"
+  }
+ ],
+ "mega": [
+  {
+   "position": 2,
+   "title": {
+    "en": "The K-Beauty Edit",
+    "ar": "مختارات الجمال الكوري"
+   },
+   "url": "/brands/seoul-dew",
+   "photo": "1608248543803-ba4f8c70ae0b"
+  },
+  {
+   "position": 2,
+   "title": {
+    "en": "Barrier Repair Ritual",
+    "ar": "طقس ترميم الحاجز"
+   },
+   "url": "/shop?concern=sensitive-skin",
+   "photo": "1611930022073-b7a4ba5fcccd"
+  },
+  {
+   "position": 3,
+   "title": {
+    "en": "Second-Skin Base",
+    "ar": "أساس كالبشرة الثانية"
+   },
+   "url": "/collections/face",
+   "photo": "1596462502278-27bfdc403348"
+  },
+  {
+   "position": 3,
+   "title": {
+    "en": "The Rosewood Lip",
+    "ar": "شفاه روزوود"
+   },
+   "url": "/collections/lips",
+   "photo": "1586495777744-4413f21062fa"
+  },
+  {
+   "position": 4,
+   "title": {
+    "en": "Silk Bond Repair",
+    "ar": "ترميم سيلك بوند"
+   },
+   "url": "/collections/hair-oils-treatments",
+   "photo": "1535585209827-a15fcdbc4c2d"
+  },
+  {
+   "position": 4,
+   "title": {
+    "en": "Scalp-First Care",
+    "ar": "عناية تبدأ من فروة الرأس"
+   },
+   "url": "/shop?concern=hair-fall",
+   "photo": "1522337360788-8b13dee7a37e"
+  },
+  {
+   "position": 5,
+   "title": {
+    "en": "Rose Absolute",
+    "ar": "خلاصة الورد"
+   },
+   "url": "/collections/body-care",
+   "photo": "1576426863848-c21f53c60b19"
+  },
+  {
+   "position": 5,
+   "title": {
+    "en": "The Bath Ritual",
+    "ar": "طقس الاستحمام"
+   },
+   "url": "/collections/body-care",
+   "photo": "1607602132700-068258431c6c"
+  },
+  {
+   "position": 6,
+   "title": {
+    "en": "Ambre Santal",
+    "ar": "أمبر سانتال"
+   },
+   "url": "/products/ambre-santal-eau-de-parfum",
+   "photo": "1541643600914-78b084683601"
+  },
+  {
+   "position": 6,
+   "title": {
+    "en": "Fleur de Thé",
+    "ar": "فلور دو تيه"
+   },
+   "url": "/products/fleur-de-the-eau-de-parfum",
+   "photo": "1592945403244-b3fbafd7f539"
+  },
+  {
+   "position": 7,
+   "title": {
+    "en": "Maison Lune",
+    "ar": "Maison Lune"
+   },
+   "url": "/brands/maison-lune",
+   "photo": "1620916566398-39f1143ab7be"
+  },
+  {
+   "position": 7,
+   "title": {
+    "en": "Oud Noir",
+    "ar": "Oud Noir"
+   },
+   "url": "/brands/oud-noir",
+   "photo": "1594035910387-fea47794261f"
+  }
+ ],
+ "article_categories": [
+  {
+   "slug": "skincare-routine",
+   "name": {
+    "en": "Skincare Routine",
+    "ar": "روتين العناية بالبشرة"
+   }
+  },
+  {
+   "slug": "ingredient-guide",
+   "name": {
+    "en": "Ingredient Guide",
+    "ar": "دليل المكونات"
+   }
+  },
+  {
+   "slug": "makeup-tutorial",
+   "name": {
+    "en": "Makeup Tutorial",
+    "ar": "دروس المكياج"
+   }
+  },
+  {
+   "slug": "beauty-tips",
+   "name": {
+    "en": "Beauty Tips",
+    "ar": "نصائح الجمال"
+   }
+  },
+  {
+   "slug": "recommendations",
+   "name": {
+    "en": "Recommendations",
+    "ar": "ترشيحات"
+   }
+  }
+ ],
+ "articles": [
+  {
+   "slug": "the-4-step-winter-routine",
+   "category": "skincare-routine",
+   "pick": true,
+   "minutes": 6,
+   "photo": "1616394584738-fc6e612e71b9",
+   "title": {
+    "en": "The 4-step winter routine for skin in any climate",
+    "ar": "روتين الشتاء في 4 خطوات لبشرتك في أي مناخ"
+   },
+   "excerpt": {
+    "en": "From humid summers to dry, heated winters, your barrier needs a different plan. A dermatologist walks through what to keep, swap and skip.",
+    "ar": "من الصيف الرطب إلى الشتاء الجاف والدافئ، يحتاج حاجز بشرتك إلى خطة مختلفة. طبيبة جلدية تشرح ما تحتفظين به وما تستبدلينه وما تتجاوزينه."
+   },
+   "body": {
+    "en": "<h2>Start gentle</h2><p>The best routines aren’t the longest — they’re the most consistent. Start with a gentle cleanser that respects your barrier, then layer from thinnest to thickest texture: toner, essence or serum, and finally a cream that seals everything in.</p><h2>Swap, don’t add</h2><p>As the air dries out, swap a foaming cleanser for a balm and a gel moisturiser for a richer cream with ceramides. You rarely need more steps — just richer ones.</p><h2>Keep the SPF</h2><p>Winter sun still ages the skin. A sheer mineral SPF every morning protects the work your serums do overnight.</p><h2>When in doubt, simplify</h2><p>A three-step routine you love will always outperform a ten-step routine you abandon after a week.</p>",
+    "ar": "<h2>ابدئي بلطف</h2><p>أفضل الروتينات ليست الأطول بل الأكثر انتظاماً. ابدئي بمنظف لطيف يحترم حاجز بشرتك، ثم ضعي الطبقات من الأخف إلى الأثقل: التونر، ثم الإيسنس أو السيروم، وأخيراً كريم يحبس كل شيء.</p><h2>استبدلي ولا تضيفي</h2><p>مع جفاف الهواء، استبدلي المنظف الرغوي ببلسم، والمرطب الجل بكريم أغنى بالسيراميد. نادراً ما تحتاجين خطوات أكثر — بل خطوات أغنى.</p><h2>حافظي على واقي الشمس</h2><p>شمس الشتاء ما زالت تسرّع شيخوخة البشرة. واقٍ معدني شفاف كل صباح يحمي ما تفعله السيرومات ليلاً.</p><h2>عند الشك، بسّطي</h2><p>روتين من ثلاث خطوات تحبينه سيتفوق دائماً على روتين من عشر خطوات تتخلين عنه بعد أسبوع.</p>"
+   },
+   "takeaways": {
+    "en": "<ul><li>Layer from thinnest to richest texture</li><li>Introduce one active at a time, two weeks apart</li><li>SPF every morning — even in winter</li><li>Patch-test new formulas behind the ear</li></ul>",
+    "ar": "<ul><li>ضعي الطبقات من الأخف إلى الأغنى</li><li>أدخلي مكوناً فعالاً واحداً كل مرة بفارق أسبوعين</li><li>واقي الشمس كل صباح — حتى في الشتاء</li><li>اختبري التركيبات الجديدة خلف الأذن</li></ul>"
+   },
+   "products": [
+    1,
+    3,
+    11
+   ]
+  },
+  {
+   "slug": "retinal-vs-retinol",
+   "category": "ingredient-guide",
+   "pick": false,
+   "minutes": 5,
+   "photo": "1617897903246-719242758050",
+   "title": {
+    "en": "Retinal vs retinol: which one belongs in your routine?",
+    "ar": "الريتينال أم الريتينول: أيهما يناسب روتينك؟"
+   },
+   "excerpt": {
+    "en": "Both are vitamin A — but one works faster. Here is how to choose, and how to start without the sting.",
+    "ar": "كلاهما فيتامين A — لكن أحدهما أسرع مفعولاً. إليك كيف تختارين وكيف تبدئين دون لسع."
+   },
+   "body": {
+    "en": "<h2>One step closer</h2><p>Retinal sits one conversion step closer to retinoic acid than retinol, so it works faster at lower strengths.</p><h2>How to start</h2><p>Begin twice a week at night, on dry skin, and buffer with moisturiser if you are sensitive.</p>",
+    "ar": "<h2>خطوة أقرب</h2><p>الريتينال أقرب بخطوة تحويل واحدة إلى حمض الريتينويك من الريتينول، لذا يعمل أسرع بتركيزات أقل.</p><h2>كيف تبدئين</h2><p>ابدئي مرتين أسبوعياً ليلاً على بشرة جافة، واستخدمي مرطباً قبله إن كانت بشرتك حساسة.</p>"
+   },
+   "takeaways": {
+    "en": "<ul><li>Retinal works faster than retinol</li><li>Start twice a week</li><li>Always wear SPF</li></ul>",
+    "ar": "<ul><li>الريتينال أسرع من الريتينول</li><li>ابدئي مرتين أسبوعياً</li><li>استخدمي واقي الشمس دائماً</li></ul>"
+   },
+   "products": [
+    1,
+    12,
+    30
+   ]
+  },
+  {
+   "slug": "soft-focus-wedding-guest-look",
+   "category": "makeup-tutorial",
+   "pick": false,
+   "minutes": 4,
+   "photo": "1522335789203-aabd1fc54bc9",
+   "title": {
+    "en": "A soft-focus wedding-guest look in ten minutes",
+    "ar": "إطلالة ناعمة لضيفة الزفاف في عشر دقائق"
+   },
+   "excerpt": {
+    "en": "Skin first, a wash of colour and a lip that lasts through dinner.",
+    "ar": "البشرة أولاً، ثم لمسة لون، وشفاه تدوم حتى العشاء."
+   },
+   "body": {
+    "en": "<h2>Prep</h2><p>Hydrate with a light gel-cream and let it settle for two minutes.</p><h2>Base and colour</h2><p>Press a serum foundation where you need it, then tap cream blush high on the cheeks.</p>",
+    "ar": "<h2>التحضير</h2><p>رطّبي بكريم جل خفيف واتركيه يستقر دقيقتين.</p><h2>الأساس واللون</h2><p>ضعي كريم الأساس السيروم حيث تحتاجين، ثم ربّتي أحمر الخدود الكريمي أعلى الوجنتين.</p>"
+   },
+   "takeaways": {
+    "en": "<ul><li>Hydrate before base</li><li>Build in thin layers</li></ul>",
+    "ar": "<ul><li>رطّبي قبل الأساس</li><li>ابني طبقات رقيقة</li></ul>"
+   },
+   "products": [
+    5,
+    19,
+    4
+   ]
+  },
+  {
+   "slug": "how-to-layer-fragrance",
+   "category": "beauty-tips",
+   "pick": false,
+   "minutes": 3,
+   "photo": "1594035910387-fea47794261f",
+   "title": {
+    "en": "How to layer fragrance so it lasts all evening",
+    "ar": "كيف تضعين العطر بطبقات ليدوم طوال المساء"
+   },
+   "excerpt": {
+    "en": "Moisturised skin holds scent longer — here is the order that works.",
+    "ar": "البشرة المرطبة تحتفظ بالعطر أطول — إليك الترتيب الصحيح."
+   },
+   "body": {
+    "en": "<h2>Start with the body</h2><p>A scented wash and an unscented or matching butter give the fragrance something to cling to.</p><h2>Then the parfum</h2><p>Spray onto pulse points and let it dry down — never rub.</p>",
+    "ar": "<h2>ابدئي بالجسم</h2><p>غسول معطّر وزبدة بلا عطر أو بعطر مشابه يمنحان العطر ما يتمسك به.</p><h2>ثم العطر</h2><p>رشّيه على نقاط النبض واتركيه يجف — لا تفركيه أبداً.</p>"
+   },
+   "takeaways": {
+    "en": "<ul><li>Moisturise first</li><li>Pulse points, no rubbing</li></ul>",
+    "ar": "<ul><li>رطّبي أولاً</li><li>نقاط النبض بلا فرك</li></ul>"
+   },
+   "products": [
+    9,
+    8,
+    13
+   ]
+  },
+  {
+   "slug": "five-serums-worth-the-shelf-space",
+   "category": "recommendations",
+   "pick": false,
+   "minutes": 7,
+   "photo": "1620916566398-39f1143ab7be",
+   "title": {
+    "en": "Editors’ picks: five serums worth the shelf space",
+    "ar": "اختيارات المحررات: خمسة سيرومات تستحق مكانها"
+   },
+   "excerpt": {
+    "en": "We tested forty serums for twelve weeks. These five earned a permanent place.",
+    "ar": "جرّبنا أربعين سيروماً لاثني عشر أسبوعاً. هذه الخمسة استحقت مكاناً دائماً."
+   },
+   "body": {
+    "en": "<h2>How we tested</h2><p>Each serum was worn for at least four weeks by three editors with different skin types.</p><h2>The winners</h2><p>Our retinal serum, vitamin C drops and snail essence topped every list.</p>",
+    "ar": "<h2>كيف اختبرنا</h2><p>استخدمت ثلاث محررات بأنواع بشرة مختلفة كل سيروم لأربعة أسابيع على الأقل.</p><h2>الفائزون</h2><p>سيروم الريتينال وقطرات فيتامين C وإيسنس الحلزون تصدّرت كل القوائم.</p>"
+   },
+   "takeaways": {
+    "en": "<ul><li>Consistency beats strength</li><li>One active at a time</li></ul>",
+    "ar": "<ul><li>الانتظام أهم من القوة</li><li>مكوّن فعال واحد كل مرة</li></ul>"
+   },
+   "products": [
+    1,
+    12,
+    11
+   ]
+  }
+ ],
+ "discounts": [
+  {
+   "code": "GLOW10",
+   "type": "percentage",
+   "value": "10.00",
+   "per_customer": 1
+  },
+  {
+   "code": "SCENT20",
+   "type": "percentage",
+   "value": "20.00",
+   "per_customer": null
+  }
+ ],
+ "deals": [
+  {
+   "name": {
+    "en": "K-Beauty: buy 2, get 1 free",
+    "ar": "الجمال الكوري: اشتري 2 واحصلي على 1 مجاناً"
+   },
+   "buy": 2,
+   "get": 1,
+   "percent": 100,
+   "brand": "seoul-dew"
+  }
+ ],
+ "pictures": {
+  "flash_sale_image_id": "1596462502278-27bfdc403348",
+  "luxe_image_2_id": "1594035910387-fea47794261f",
+  "luxe_image_3_id": "1599305090598-fe179d501227",
+  "newsletter_image_id": "1598440947619-2c35fc9aa908",
+  "listing_image_id": "1620916566398-39f1143ab7be",
+  "auth_image_id": "1608248543803-ba4f8c70ae0b",
+  "track_image_id": "1612817288484-6f916006741a",
+  "not_found_image_id": "1526947425960-945c6e72858f"
+ },
+ "about_photos": [
+  "1620916566398-39f1143ab7be",
+  "1598440947619-2c35fc9aa908"
+ ]
+}

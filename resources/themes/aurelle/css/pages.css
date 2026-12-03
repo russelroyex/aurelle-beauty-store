@@ -1,0 +1,163 @@
+/*
+ * Aurelle — screens and parts the design does not draw (bag page, empty states, forms, account
+ * extras, rich text), from the approved mockups. Same tokens as the design (custom.css): ink
+ * #222634, rose #B5606F, lines #E1E8F2 / #CDD7E6, Poppins headings, Montserrat text.
+ */
+:root { --au-ink: #222634; --au-rose: #B5606F; --au-rose2: #D98C9A; --au-blush: #FBF1F2; --au-line: #E1E8F2; --au-line2: #CDD7E6; --au-pale: #F5F8FC; --au-pale2: #F7F9FC; --au-muted: #5F6579; --au-muted2: #7A8093; --au-gold: #8A6B44; --au-gold2: #C6A477; --au-sky: #E6EEF8; }
+
+/* Page frame, headings and text */
+.au-wrap { max-width: var(--container-max, 1440px); margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); }
+.au-crumb { font-size: 12.5px; color: var(--au-muted2); padding: 22px 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
+.au-crumb a { color: inherit; text-decoration: none; }
+.au-crumb b { color: var(--au-ink); font-weight: 500; }
+.au-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 11.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--au-gold); font-weight: 500; }
+.au-eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--au-gold2); }
+.au-h1 { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); letter-spacing: -.03em; line-height: 1.02; margin: 14px 0 0; color: var(--au-ink); }
+.au-h1 em, .au-h2 em { font-style: italic; font-weight: 500; color: var(--au-rose); }
+.au-h1 small { font-size: clamp(16px, 1.6vw, 22px); color: var(--au-muted2); font-weight: 500; letter-spacing: 0; }
+.au-h2 { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: clamp(26px, 3vw, 40px); letter-spacing: -.03em; line-height: 1.05; margin: 12px 0 0; color: var(--au-ink); }
+.au-h3 { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -.01em; margin: 0; color: var(--au-ink); }
+.au-p { font-size: 14.5px; line-height: 1.7; color: var(--au-muted); margin: 10px 0 0; }
+.au-mini, .au-muted { font-size: 12px; color: var(--au-muted2); }
+.au-link { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; border-bottom: 1px solid var(--au-ink); padding-bottom: 3px; color: var(--au-ink); text-decoration: none; }
+.au-link-plain { color: inherit; text-decoration: none; }
+
+/* Buttons, chips, inputs */
+.au-btn { display: inline-flex; align-items: center; justify-content: center; gap: 14px; background: var(--au-ink); color: #fff; border: 0; border-radius: 999px; padding: 0 26px; font: 500 12px 'Montserrat', sans-serif; letter-spacing: .18em; text-transform: uppercase; height: 52px; cursor: pointer; text-decoration: none; }
+.au-btn:hover { background: var(--au-rose); color: #fff; }
+.au-btn.full { width: 100%; height: 56px; }
+.au-btn.ghost { background: #fff; color: var(--au-ink); border: 1px solid var(--au-ink); height: 48px; }
+.au-btn.ghost:hover { background: var(--au-ink); color: #fff; }
+.au-btn[disabled] { opacity: .5; cursor: not-allowed; }
+.au-chip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--au-line2); border-radius: 999px; padding: 7px 14px; font-size: 12.5px; color: var(--au-ink); background: #fff; text-decoration: none; cursor: pointer; }
+.au-chip.on { background: var(--au-ink); color: #fff; border-color: var(--au-ink); }
+.au-chip.rose { background: var(--au-blush); border-color: #F2B8C3; color: var(--au-rose); font-weight: 600; }
+.au-input { height: 48px; width: 100%; border: 1px solid var(--au-line2); border-radius: 999px; padding: 0 18px; font: 400 14px 'Montserrat', sans-serif; color: var(--au-ink); background: #fff; outline: none; }
+textarea.au-input { height: auto; min-height: 110px; border-radius: 18px; padding: 14px 18px; resize: vertical; }
+select.au-input { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--au-ink) 50%), linear-gradient(135deg, var(--au-ink) 50%, transparent 50%); background-position: calc(100% - 22px) 21px, calc(100% - 17px) 21px; background-size: 5px 5px; background-repeat: no-repeat; padding-inline-end: 40px; }
+[dir="rtl"] select.au-input { background-position: 22px 21px, 17px 21px; }
+.au-input:focus { border-color: var(--au-ink); }
+.au-label { display: block; font-size: 12.5px; font-weight: 500; color: var(--au-ink); margin: 14px 0 6px; }
+.au-error { color: #B3261E; font-size: 12.5px; margin: 6px 0 0; }
+.au-ok { background: #E6F1EC; color: #2F6B52; border-radius: 14px; padding: 12px 16px; font-size: 13.5px; }
+.au-alert { background: var(--au-blush); color: #9E4E5D; border-radius: 14px; padding: 12px 16px; font-size: 13.5px; }
+.au-form .au-input + .au-input { margin-top: 10px; }
+.au-check { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: var(--au-muted); cursor: pointer; }
+.au-check input { accent-color: var(--au-ink); width: 18px; height: 18px; margin-top: 1px; }
+
+/* Cards, rows, totals, progress */
+.au-card { background: #fff; border: 1px solid var(--au-line); border-radius: 22px; }
+.au-soft { background: var(--au-sky); border-radius: 24px; padding: 30px; }
+.au-qty { display: inline-flex; align-items: center; border: 1px solid var(--au-line2); border-radius: 999px; height: 38px; }
+.au-qty button { width: 36px; height: 36px; border: 0; background: none; font-size: 16px; color: var(--au-ink); cursor: pointer; }
+.au-qty span { min-width: 22px; text-align: center; font-weight: 500; font-size: 14px; }
+.au-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: var(--au-muted); padding: 6px 0; }
+.au-row b { color: var(--au-ink); font-weight: 500; }
+.au-row.rose b { color: var(--au-rose); }
+.au-total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--au-line); padding-top: 14px; margin-top: 8px; font-size: 18px; color: var(--au-ink); }
+.au-total b { font-family: 'Poppins', sans-serif; font-size: 24px; font-weight: 600; }
+.au-prog { height: 4px; border-radius: 9px; background: var(--au-line); overflow: hidden; margin-top: 10px; }
+.au-prog i { display: block; height: 100%; background: var(--au-rose); border-radius: 9px; transition: width .6s; }
+.au-ico { width: 44px; height: 44px; border-radius: 14px; background: var(--au-blush); color: var(--au-rose); display: grid; place-items: center; flex: none; }
+.au-pay-marks { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.au-logo-pay { min-width: 46px; height: 30px; border-radius: 7px; display: grid; place-items: center; font: 700 10.5px 'Montserrat', sans-serif; letter-spacing: .04em; padding: 0 8px; background: #fff; }
+
+/* Bag page (approved mockup "Bag page") */
+.au-bag { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 28px; align-items: start; }
+@media (min-width: 1000px) { .au-bag { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; } .au-bag-side { position: sticky; top: 120px; } }
+.au-bag-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 18px; }
+.au-ship { background: var(--au-blush); border-radius: 16px; padding: 16px 20px; font-size: 13.5px; color: var(--au-ink); }
+.au-line { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--au-line); }
+.au-line-img { height: 104px; border-radius: 16px; background: linear-gradient(160deg, #EEF2F8, #E3EAF4) center / cover no-repeat; display: block; }
+.au-line-brand { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--au-muted2); }
+.au-line-name { font: 600 15px 'Poppins', sans-serif; color: var(--au-ink); margin-top: 3px; display: block; text-decoration: none; }
+.au-line-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 12px; }
+.au-line-price { font: 600 15px 'Poppins', sans-serif; color: var(--au-ink); text-align: end; }
+.au-line-price s { color: var(--au-muted2); font: 400 13px 'Montserrat', sans-serif; margin-inline-start: 8px; }
+.au-line-acts { display: flex; gap: 16px; margin-top: 10px; }
+.au-line-acts button, .au-line-acts a { font-size: 12.5px; color: var(--au-muted); text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer; }
+@media (min-width: 700px) {
+  .au-line { grid-template-columns: 120px minmax(0, 1fr) auto auto; gap: 24px; align-items: center; padding: 22px 0; }
+  .au-line-img { height: 132px; }
+  .au-line-name { font-size: 17px; }
+  .au-line-foot { display: contents; }
+  .au-line-price { min-width: 110px; font-size: 17px; }
+}
+.au-gift { display: flex; gap: 16px; align-items: center; margin-top: 22px; border: 1px dashed var(--au-line2); border-radius: 18px; padding: 16px 20px; }
+.au-gift textarea { margin-top: 10px; }
+
+/* Empty states (approved mockup "Empty states") */
+.au-empty { text-align: center; padding: 56px 28px; }
+.au-empty .au-h3 { font-size: 22px; margin-top: 20px; }
+.au-empty .au-p { max-width: 360px; margin: 8px auto 0; }
+.au-empty .au-btn { margin-top: 22px; }
+.au-chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 22px; }
+
+/* Rich text written in the admin (pages, journal, product accordion) */
+.au-rich { line-height: 1.75; color: var(--au-muted); font-size: 14.5px; }
+.au-rich h2, .au-rich h3 { font-family: 'Poppins', sans-serif; color: var(--au-ink); letter-spacing: -.02em; margin: 1.6em 0 .5em; }
+.au-rich h2 { font-size: 24px; } .au-rich h3 { font-size: 19px; }
+.au-rich p { margin: 0 0 1em; }
+.au-rich ul, .au-rich ol { padding-inline-start: 20px; margin: 0 0 1em; }
+.au-rich li { margin: 4px 0; }
+.au-rich a { color: var(--au-rose); }
+.au-rich img { max-width: 100%; height: auto; border-radius: 18px; }
+.au-rich blockquote { margin: 1.4em 0; padding-inline-start: 18px; border-inline-start: 3px solid var(--au-rose2); font-family: 'Poppins', sans-serif; font-size: 20px; color: var(--au-ink); }
+.au-rich strong { color: var(--au-ink); font-weight: 600; }
+
+/* Product page extras: review form stars, review photos, back-in-stock form */
+.au-stars { border: 0; padding: 0; margin: 0; display: inline-flex; flex-direction: row-reverse; justify-content: flex-end; gap: 4px; }
+.au-stars legend { width: 100%; margin-bottom: 6px; }
+.au-stars input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.au-stars label { font-size: 28px; color: var(--au-line2); cursor: pointer; line-height: 1; }
+.au-stars input:checked ~ label, .au-stars label:hover, .au-stars label:hover ~ label { color: var(--au-rose); }
+.au-stars input:focus-visible + label { outline: 2px solid var(--au-ink); border-radius: 4px; }
+.au-review-photos { display: flex; gap: 8px; margin-top: 10px; }
+.au-review-photos img { width: 72px; height: 72px; object-fit: cover; border-radius: 12px; }
+.au-notify .product-detail__div-30 { margin-top: 8px; }
+.au-notify .au-input { flex: 1; }
+
+/* Account pages that are not in the design (points, saved cards, reviews) */
+.au-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.au-table th { text-align: start; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--au-muted2); font-weight: 500; padding: 10px 12px; border-bottom: 1px solid var(--au-line); }
+.au-table td { padding: 14px 12px; border-bottom: 1px solid var(--au-line); color: var(--au-ink); }
+.au-badge { display: inline-block; border-radius: 999px; padding: 4px 10px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; background: var(--au-pale); color: var(--au-ink); }
+.au-badge.ok { background: #E6F1EC; color: #3D7A60; } .au-badge.wait { background: #FBF1E6; color: #9A6A2E; } .au-badge.off { background: var(--au-blush); color: var(--au-rose); }
+.au-grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 700px) { .au-grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Checkout: the Glow points switch in the summary (approved mockup "Checkout") */
+.au-points { align-items: center; background: #fff; border-radius: 16px; padding: 12px 14px; margin: 14px 0 4px; }
+.au-switch { appearance: none; width: 40px; height: 24px; border-radius: 99px; background: var(--au-line2); position: relative; cursor: pointer; flex: none; margin: 0; transition: background .2s; }
+.au-switch::after { content: ""; position: absolute; inset-inline-start: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: inset-inline-start .2s; }
+.au-switch:checked { background: var(--au-ink); }
+.au-switch:checked::after { inset-inline-start: 19px; }
+.au-switch:focus-visible { outline: 2px solid var(--au-rose); outline-offset: 2px; }
+
+/* Contact page: the design drew the map with a third-party frame; the shop shows the page's
+   first picture there instead (no outside requests). Topic chips are real radio buttons;
+   quick answers open in place. */
+.au-map { background: linear-gradient(150deg, #E6EEF8, #F6E3EC) center / cover no-repeat; min-height: 320px; }
+.au-topic { position: relative; cursor: pointer; border: 1px solid var(--au-line2); background: #fff; color: var(--au-ink); }
+.au-topic input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.au-topic:has(input:checked) { background: var(--au-ink); color: #fff; border-color: var(--au-ink); }
+.au-topic:has(input:focus-visible) { outline: 2px solid var(--au-rose); outline-offset: 2px; }
+.au-qa { display: block; cursor: pointer; }
+.au-qa summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; list-style: none; }
+.au-qa summary::-webkit-details-marker { display: none; }
+.au-qa .au-p { margin: 10px 0 0; white-space: normal; }
+
+/* Policy pages: the page's own lists drawn like the design's legal bullets (a rose dot). */
+.au-legal p { margin: 0 0 12px; }
+.au-legal ul { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+.au-legal li { position: relative; padding-inline-start: 22px; color: #3E4458; }
+.au-legal li::before { content: ""; position: absolute; inset-inline-start: 4px; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: var(--au-rose2); }
+
+/* Brand page head: the homepage brand panel (picture, city, story) used as the page title. */
+.au-brand-hero.au-brand-hero { margin-top: 18px; min-height: 340px; }
+
+/* Journal article text written in the admin, in the design's article type: its paragraphs,
+   headings and quote match blog-details__p-15, __h-16 and __blockquote-30. */
+.au-article { font-size: 16px; line-height: 1.85; color: #3E4458; }
+.au-article h2 { font-size: clamp(22px, 2vw, 28px); margin-top: 36px; }
+.au-article blockquote { font-size: clamp(20px, 2vw, 26px); line-height: 1.4; color: var(--au-ink); border-inline-start-color: var(--au-rose); }

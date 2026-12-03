@@ -1,0 +1,60 @@
+/*
+ * Aurelle — Arabic (right-to-left). The page is mirrored by dir="rtl" (the design's flex and
+ * grid layouts follow it); what the browser cannot know is listed here.
+ */
+
+/* Arrows point the way the reader goes: mirrored in Arabic. */
+[dir="rtl"] .404__svg-14,
+[dir="rtl"] .about-us__svg-58,
+[dir="rtl"] .brand-directory__svg-27,
+[dir="rtl"] .contact__svg-114,
+[dir="rtl"] .contact__svg-120,
+[dir="rtl"] .contact__svg-85,
+[dir="rtl"] .faq__svg-21,
+[dir="rtl"] .faq__svg-31,
+[dir="rtl"] .footer__svg-75,
+[dir="rtl"] .home-best-sellers__svg-11,
+[dir="rtl"] .home-best-sellers__svg-13,
+[dir="rtl"] .home-best-sellers__svg-19,
+[dir="rtl"] .home-brands__svg-21,
+[dir="rtl"] .home-categories__svg-19,
+[dir="rtl"] .home-categories__svg-9,
+[dir="rtl"] .home-combo-packages__svg-14,
+[dir="rtl"] .home-combo-packages__svg-16,
+[dir="rtl"] .home-combo-packages__svg-46,
+[dir="rtl"] .home-flash-sale__svg-25,
+[dir="rtl"] .home-hero__svg-15,
+[dir="rtl"] .home-hero__svg-33,
+[dir="rtl"] .home-hero__svg-35,
+[dir="rtl"] .home-hero__svg-47,
+[dir="rtl"] .home-hero__svg-61,
+[dir="rtl"] .home-journal__svg-16,
+[dir="rtl"] .home-journal__svg-31,
+[dir="rtl"] .home-journal__svg-9,
+[dir="rtl"] .home-new-arrivals__svg-7,
+[dir="rtl"] .home-new-arrivals__svg-9,
+[dir="rtl"] .home-newsletter__svg-22,
+[dir="rtl"] .home-offers__svg-9,
+[dir="rtl"] .home-promo__svg-40,
+[dir="rtl"] .home-shop-by-concern__svg-32,
+[dir="rtl"] .journal__svg-24,
+[dir="rtl"] .layout__svg-6,
+[dir="rtl"] .layout__svg-9,
+[dir="rtl"] .sidebar__svg-132 { transform: scaleX(-1); }
+
+/* Arabic letters join: the design's letter-spacing (and negative tracking on headings) would
+   pull them apart, so it is off in Arabic. The Arabic font itself comes from theme.css. */
+[dir="rtl"] [class*="__"] { letter-spacing: 0 !important; }
+
+/* Numbers, prices, codes and phone numbers keep their own order inside Arabic text. */
+[dir="rtl"] :is(.product-card__span-21, .product-card__span-22, .product-detail__span-21, .sidebar__span-45, .au-line-price, [data-sum], .home-flash-sale__div-20, .home-hero__div-52) { unicode-bidi: plaintext; }
+
+/* Signed figures ("-20%") have no Arabic letter to set their direction, so they are set
+   left-to-right or the minus sign would end up after the number. */
+[dir="rtl"] .product-card__span-6 { direction: ltr; unicode-bidi: isolate; }
+
+/* Rails scroll from the right in Arabic; their fade edges swap sides. */
+[dir="rtl"] [data-rail] { direction: rtl; }
+
+/* The drawers slide in from the left in Arabic. */
+[dir="rtl"] .sidebar__aside-313 { left: 0; right: auto; box-shadow: 30px 0 60px -30px rgba(34, 38, 52, .35); }

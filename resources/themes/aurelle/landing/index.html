@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelle — Beauty E-commerce for Laravel</title>
+<meta name="description" content="Aurelle is a complete skincare, makeup and fragrance store for Laravel 12: a pixel-perfect storefront in English and Arabic, a Shopify-style admin, Stripe, PayPal, Tabby, COD, Aramex and UPS.">
+<meta name="theme-color" content="#222634">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aurelle">
+<meta property="og:title" content="Aurelle — A beauty store that sells itself">
+<meta property="og:description" content="Pixel-perfect beauty storefront, English and Arabic, Shopify-style admin. Laravel 12.">
+<meta property="og:image" content="assets/shot-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="vendor/fonts/fonts.css">
+<link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+<header class="hero dark" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div class="top">
+      <img src="assets/aurelle-logo-white.png" alt="Aurelle" width="175" height="40">
+      <nav aria-label="Sections"><a href="#features">Features</a><a href="#pages">Pages</a><a href="#admin">Admin</a><a href="#stack">Tech</a></nav>
+      <a class="btn white" href="{{shop_url}}">Live demo</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow light">Laravel 12 · beauty e-commerce</div>
+        <h1>A beauty store that <em>sells itself</em></h1>
+        <p>Aurelle is a complete skincare, makeup and fragrance shop: a pixel-perfect storefront, a Shopify-style admin, and everything between the first click and the delivered parcel.</p>
+        <div class="ctas">
+          <a class="btn rose" href="https://vibe96.com/" rel="noopener">Buy on vibe96<span class="ar">→</span></a>
+          <a class="btn ghost" href="{{admin_url}}">View the admin</a>
+        </div>
+        <div class="stats">
+          <div><b>30+</b><span>Store pages</span></div>
+          <div><b>EN · AR</b><span>Real RTL</span></div>
+          <div><b>4</b><span>Payment methods</span></div>
+          <div><b>2</b><span>Live carriers</span></div>
+        </div>
+      </div>
+      <div class="shots">
+        <div class="s1 frame"><div class="bar"><i></i><i></i><i></i><span>aurelle — home</span></div><img src="assets/shot-home.jpg" alt="The Aurelle homepage" width="1280" height="720"></div>
+        <div class="s2 frame dark"><div class="bar"><i></i><i></i><i></i><span>admin — orders</span></div><img src="assets/shot-admin-orders.jpg" alt="Orders in the admin" width="1280" height="720" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="pad" id="features">
+    <div class="wrap">
+      <div class="eyebrow">What's inside</div>
+      <h2>Everything a beauty brand <em>needs</em></h2>
+      <div class="cards">
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><h3>Every page from the design</h3><p>Home, shop with filters, product, bag, one-page checkout, account, journal, combos, brands, FAQ, 404 — all built.</p></div>
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span><h3>English + Arabic, real RTL</h3><p>A proper right-to-left layout and Arabic font, plus USD, AED and any currency you switch on.</p></div>
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Stripe, PayPal, Tabby, COD</h3><p>Cards with Apple Pay and Google Pay, PayPal, pay-later and cash on delivery — keys in the admin.</p></div>
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><h3>Flat rates, Aramex and UPS</h3><p>Rates by country, live carrier quotes, shipping labels and tracking from the order page.</p></div>
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L19 8.2l-3.8 3.3 1.1 5L12 14l-4.3 2.5 1.1-5L5 8.2l5.1-.6Z"/></svg></span><h3>Glow points and combos</h3><p>Loyalty points with tiers, fixed-price ritual sets, deals with countdowns and discount codes.</p></div>
+        <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><h3>Shopify-style admin</h3><p>Orders, refunds, returns, inventory, analytics with a live traffic map, backups and roles.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad pages" id="pages">
+    <div class="wrap">
+      <div class="eyebrow">Every page included</div>
+      <h2>From first glance to <em>reorder</em></h2>
+      <div class="chips"><span>Home</span><span>Shop &amp; filters</span><span>Product</span><span>Quick view</span><span>Bag</span><span>Checkout</span><span>Account</span><span>Glow points</span><span>Wishlist</span><span>Order tracking</span><span>Combo packages</span><span>Brand directory</span><span>Journal</span><span>Article</span><span>About</span><span>Contact</span><span>FAQ</span><span>Privacy</span><span>Terms</span><span>404</span></div>
+      <div class="trio">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>shop</span></div><img src="assets/shot-shop.jpg" alt="The shop with filters" width="1280" height="720" loading="lazy"></div>
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>product</span></div><img src="assets/shot-product.jpg" alt="A product page" width="1280" height="720" loading="lazy"></div>
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>checkout</span></div><img src="assets/shot-checkout.jpg" alt="The one-page checkout" width="1280" height="720" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="admin">
+    <div class="wrap admin">
+      <div>
+        <div class="eyebrow">The admin</div>
+        <h2>Run it like <em>Shopify</em></h2>
+        <p>Partial fulfilment and refunds, Aramex and UPS labels, returns, draft orders and payment links. Edit every banner, menu, page and homepage section in both languages, with an HTML editor everywhere.</p>
+        <div class="ticks"><div>✓ Owner, Manager, Orders and Content roles</div><div>✓ Backups, clean-up and demo data in one click</div><div>✓ Sales, funnel and live traffic map</div><div>✓ Read-only demo mode for showing it off</div></div>
+      </div>
+      <div class="frame dark"><div class="bar"><i></i><i></i><i></i><span>admin — dashboard</span></div><img src="assets/shot-admin-dashboard.jpg" alt="The admin dashboard" width="1280" height="720" loading="lazy"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="close dark" id="stack">
+  <div class="wrap">
+    <div class="eyebrow light center">Laravel 12 · PHP 8.2 · MySQL · Tailwind 4 · Vite 7</div>
+    <h2>Open your <em>atelier</em> today</h2>
+    <p>Install on cPanel, a VPS or Docker in minutes. Start with the demo shop or a clean store.</p>
+    <div class="ctas"><a class="btn rose" href="https://vibe96.com/" rel="noopener">Buy on vibe96<span class="ar">→</span></a><a class="btn white big" href="{{shop_url}}">Live demo</a></div>
+    <small>© 2026 Aurelle · Theme by Vibe96</small>
+  </div>
+</footer>
+</body>
+</html>

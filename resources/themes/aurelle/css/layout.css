@@ -1,0 +1,110 @@
+/*
+ * Generated from the design: the layout values its script set as inline styles (spacing, grids,
+ * columns, sizes) at its own breakpoints (480, 600, 700, 768, 900, 992, 1000, 1100, 1200, 1440 px),
+ * written as CSS so the shop needs no script for layout. Doubled class = the weight the inline
+ * style had over design.css; a script that moves something (menus, sliders) can still set it.
+ */
+.account__div-5.account__div-5{grid-template-columns:minmax(0px, 1fr)}
+@media (min-width:1000px){.account__div-5.account__div-5{grid-template-columns:280px minmax(0px, 1fr)}}
+.blog-details__div-12.blog-details__div-12{grid-template-columns:minmax(0px, 1fr)}
+@media (min-width:1000px){.blog-details__div-12.blog-details__div-12{grid-template-columns:minmax(0px, 1fr) 300px}}
+.brand-directory__button-14.brand-directory__button-14{opacity:1}
+.faq__div-13.faq__div-13{grid-template-columns:minmax(0px, 1fr)}
+@media (min-width:1000px){.faq__div-13.faq__div-13{grid-template-columns:300px minmax(0px, 1fr)}}
+.faq__div-14.faq__div-14{flex-direction:row;position:relative;top:0}
+@media (min-width:900px){.faq__div-14.faq__div-14{position:sticky;top:170px}}
+@media (min-width:1000px){.faq__div-14.faq__div-14{flex-direction:column}}
+.footer__div-56.footer__div-56{grid-column:span 1}
+@media (min-width:1100px){.footer__div-56.footer__div-56{grid-column:span 2}}
+.header-section.header-section{top:0px;background:rgba(250, 250, 251, 0.92);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgb(225, 232, 242);pointer-events:auto;box-shadow:none}
+.header__div-2.header__div-2{padding:14px clamp(20px, 3vw, 56px) 4px;grid-template-columns:auto minmax(0px, 1fr) auto}
+.header__img-4.header__img-4{height:44px}
+.header__label-28.header__label-28{display:none}
+@media (min-width:1200px){.header__label-28.header__label-28{display:flex}}
+.header__label-6.header__label-6{border:1px solid transparent;background:rgb(234, 240, 248);box-shadow:none}
+.header__nav-80.header__nav-80{justify-self:stretch;width:100%;padding:8px 0px 2px;border-top:1px solid rgb(228, 234, 243);margin-top:8px;background:transparent;box-shadow:none;backdrop-filter:none}
+.header__span-11.header__span-11{display:none}
+@media (min-width:1200px){.header__span-11.header__span-11{display:flex}}
+.header__span-38.header__span-38{display:none}
+@media (min-width:1200px){.header__span-38.header__span-38{display:flex}}
+.header__span-81.header__span-81{left:0px;top:0px;width:0px;height:0px;background:rgb(230, 238, 248);opacity:0}
+.header__svg-41.header__svg-41{transform:rotate(0deg)}
+.header__svg-85.header__svg-85{transform:rotate(0deg)}
+.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.8 * (100% + 0px - clamp(12px, 1.6vw, 24px)))}
+@media (min-width:480px){.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.555556 * (100% + 0px - clamp(12px, 1.6vw, 24px)))}}
+@media (min-width:768px){.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.4 * (100% + 0px - (2 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:992px){.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.333333 * (100% + 0px - (2 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:1200px){.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.25 * (100% + 0px - (3 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:1440px){.home-best-sellers__div-15.home-best-sellers__div-15{flex:0 0 calc(0.2 * (100% + 0px - (4 * clamp(12px, 1.6vw, 24px))))}}
+.home-categories__div-10.home-categories__div-10{grid-template-columns:repeat(2, minmax(0px, 1fr));grid-auto-rows:220px}
+@media (min-width:700px){.home-categories__div-10.home-categories__div-10{grid-template-columns:repeat(3, minmax(0px, 1fr));grid-auto-rows:240px}}
+@media (min-width:1100px){.home-categories__div-10.home-categories__div-10{grid-template-columns:repeat(6, minmax(0px, 1fr));grid-auto-rows:clamp(230px, 17vw, 280px)}}
+.home-combo-packages__div-18.home-combo-packages__div-18{flex:0 0 calc(0.869565 * (100% - clamp(20px, 4vw, 64px) - clamp(14px, 1.6vw, 22px)))}
+@media (min-width:480px){.home-combo-packages__div-18.home-combo-packages__div-18{flex:0 0 calc(0.625 * (100% - clamp(20px, 4vw, 64px) - clamp(14px, 1.6vw, 22px)))}}
+@media (min-width:768px){.home-combo-packages__div-18.home-combo-packages__div-18{flex:0 0 calc(0.454545 * (100% - clamp(20px, 4vw, 64px) - (2 * clamp(14px, 1.6vw, 22px))))}}
+@media (min-width:992px){.home-combo-packages__div-18.home-combo-packages__div-18{flex:0 0 calc(0.333333 * (100% - clamp(20px, 4vw, 64px) - (2 * clamp(14px, 1.6vw, 22px))))}}
+@media (min-width:1200px){.home-combo-packages__div-18.home-combo-packages__div-18{flex:0 0 calc(0.25 * (100% - clamp(20px, 4vw, 64px) - (3 * clamp(14px, 1.6vw, 22px))))}}
+.home-hero__div-19.home-hero__div-19{display:none}
+@media (min-width:700px){.home-hero__div-19.home-hero__div-19{display:grid}}
+.home-hero__div-2.home-hero__div-2{grid-template-columns:1fr}
+@media (min-width:1100px){.home-hero__div-2.home-hero__div-2{grid-template-columns:minmax(0px, 2.2fr) minmax(0px, 1fr)}}
+.home-hero__div-3.home-hero__div-3{min-height:440px;background:linear-gradient(120deg, rgb(251, 229, 221) 0%, rgb(246, 227, 236) 60%, rgb(238, 243, 250) 100%)}
+@media (min-width:700px){.home-hero__div-3.home-hero__div-3{min-height:clamp(440px, 36vw, 540px)}}
+.home-hero__div-36.home-hero__div-36{grid-template-rows:auto;grid-template-columns:1fr}
+@media (min-width:600px){.home-hero__div-36.home-hero__div-36{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.home-hero__div-36.home-hero__div-36{grid-template-rows:1fr 1fr;grid-template-columns:1fr}}
+.home-hero__div-5.home-hero__div-5{grid-template-columns:1fr}
+@media (min-width:700px){.home-hero__div-5.home-hero__div-5{grid-template-columns:minmax(0px, 1.1fr) minmax(0px, 1fr)}}
+.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.8 * (100% - clamp(16px, 4vw, 56px) - clamp(12px, 1.6vw, 24px)))}
+@media (min-width:480px){.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.555556 * (100% - clamp(16px, 4vw, 56px) - clamp(12px, 1.6vw, 24px)))}}
+@media (min-width:768px){.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.4 * (100% - clamp(16px, 4vw, 56px) - (2 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:992px){.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.333333 * (100% - clamp(16px, 4vw, 56px) - (2 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:1200px){.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.25 * (100% - clamp(16px, 4vw, 56px) - (3 * clamp(12px, 1.6vw, 24px))))}}
+@media (min-width:1440px){.home-new-arrivals__div-11.home-new-arrivals__div-11{flex:0 0 calc(0.2 * (100% - clamp(16px, 4vw, 56px) - (4 * clamp(12px, 1.6vw, 24px))))}}
+.home-newsletter__span-67.home-newsletter__span-67{width:84%}
+.legal__div-14.legal__div-14{grid-template-columns:minmax(0px, 1fr)}
+@media (min-width:1000px){.legal__div-14.legal__div-14{grid-template-columns:300px minmax(0px, 1fr)}}
+.order-tracking__div-18.order-tracking__div-18{grid-column:span 1}
+@media (min-width:1100px){.order-tracking__div-18.order-tracking__div-18{grid-column:span 2}}
+.order-tracking__span-27.order-tracking__span-27{width:60%}
+.product-detail__button-59.product-detail__button-59{border:1.5px solid rgb(34, 38, 52);opacity:1}
+.product-detail__div-11.product-detail__div-11{background-size:cover;background-position:center center}
+/* Sticky side columns (product gallery, FAQ, account and listing sides): the design's top value
+   is only for the sticky desktop column; on a phone the box is relative, so top is reset to 0 or
+   it would be pushed down over what follows. */
+.product-detail__div-7.product-detail__div-7{flex-direction:column-reverse;position:relative;top:0}
+@media (min-width:900px){.product-detail__div-7.product-detail__div-7{flex-direction:row;position:sticky;top:150px}}
+.product-detail__div-8.product-detail__div-8{flex-direction:row}
+@media (min-width:900px){.product-detail__div-8.product-detail__div-8{flex-direction:column}}
+.product-detail__div-82.product-detail__div-82{grid-column:span 1}
+@media (min-width:1100px){.product-detail__div-82.product-detail__div-82{grid-column:span 2}}
+.product-detail__div-93.product-detail__div-93{grid-template-columns:repeat(2, minmax(0px, 1fr))}
+@media (min-width:900px){.product-detail__div-93.product-detail__div-93{grid-template-columns:repeat(3, minmax(0px, 1fr))}}
+@media (min-width:1200px){.product-detail__div-93.product-detail__div-93{grid-template-columns:repeat(4, minmax(0px, 1fr))}}
+.product-detail__span-26.product-detail__span-26{background:rgb(94, 154, 110)}
+.product-detail__span-63.product-detail__span-63{background:rgb(34, 38, 52)}
+.product-detail__svg-37.product-detail__svg-37{fill:none;stroke:rgb(34, 38, 52)}
+.shop__button-19.shop__button-19{background:rgb(34, 38, 52);color:rgb(245, 248, 252)}
+.shop__button-21.shop__button-21{background:transparent;color:rgb(34, 38, 52)}
+.shop__div-23.shop__div-23{grid-template-columns:minmax(0px, 1fr)}
+@media (min-width:900px){.shop__div-23.shop__div-23{grid-template-columns:240px minmax(0px, 1fr)}}
+.sidebar-section.sidebar-section{position:fixed;top:0px;bottom:0px;z-index:61;width:min(360px, 88vw);max-height:100vh;padding:20px 24px 24px;display:none}
+@media (min-width:900px){.sidebar-section.sidebar-section{position:sticky;top:170px;bottom:auto;z-index:1;width:auto;max-height:calc(-170px + 100vh);padding:0px 8px 0px 0px;display:flex}}
+.sidebar__aside-169.sidebar__aside-169{position:relative;top:0}
+@media (min-width:900px){.sidebar__aside-169.sidebar__aside-169{position:sticky;top:170px}}
+.sidebar__aside-187.sidebar__aside-187{position:relative;top:0}
+@media (min-width:900px){.sidebar__aside-187.sidebar__aside-187{position:sticky;top:170px}}
+.sidebar__aside-206.sidebar__aside-206{position:relative;top:0}
+@media (min-width:900px){.sidebar__aside-206.sidebar__aside-206{position:sticky;top:170px}}
+.sidebar__aside-58.sidebar__aside-58{position:relative;top:0}
+@media (min-width:900px){.sidebar__aside-58.sidebar__aside-58{position:sticky;top:170px}}
+.sidebar__button-18.sidebar__button-18{border:1px solid rgb(205, 215, 230);background:transparent;color:rgb(34, 38, 52)}
+.sidebar__button-21.sidebar__button-21{border:1px solid rgb(205, 215, 230);background:transparent;color:rgb(34, 38, 52)}
+.sidebar__div-34.sidebar__div-34{grid-template-columns:repeat(2, minmax(0px, 1fr))}
+@media (min-width:1200px){.sidebar__div-34.sidebar__div-34{grid-template-columns:repeat(3, minmax(0px, 1fr))}}
+.sidebar__div-56.sidebar__div-56{width:64%}
+.sidebar__div-75.sidebar__div-75{grid-column:span 1}
+@media (min-width:1200px){.sidebar__div-75.sidebar__div-75{grid-column:span 2}}
+.sidebar__span-15.sidebar__span-15{background:transparent}
+.sidebar__span-30.sidebar__span-30{background:rgb(205, 215, 230)}
+.sidebar__span-31.sidebar__span-31{left:3px}
